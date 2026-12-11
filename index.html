@@ -4,24 +4,176 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Burka Games</title>
-<link rel="icon" href="ikon.png">
-<link rel="stylesheet" href="stil.css">
+<meta name="description" content="Burka Games, Türkiye'den küçük ve bağımsız bir mobil oyun stüdyosu. İlk oyunumuz: Gündüz Kuşağı Simülasyonu.">
+<meta name="theme-color" content="#0a1430">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Burka Games">
+<meta property="og:description" content="Türkiye'den küçük, bağımsız bir mobil oyun stüdyosu. İlk oyunumuz: Gündüz Kuşağı Simülasyonu.">
+<meta property="og:image" content="https://burakuloglu.github.io/img/kapak.jpg">
+<meta property="og:url" content="https://burakuloglu.github.io/">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="logo-180.png" type="image/png">
+<link rel="apple-touch-icon" href="logo-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>
+(function () {
+  var d = document.documentElement, l = null;
+  try { l = localStorage.getItem('dil'); } catch (e) {}
+  if (l === 'en') { d.lang = 'en'; d.classList.add('ingilizce'); }
+})();
+</script>
 </head>
 <body>
-<main>
-<h1>Burka Games</h1>
-<p class="alt">Küçük, bağımsız bir oyun geliştiricisi.</p>
 
-<div class="kart">
-<img src="ikon.png" alt="">
-<div>
-<h2>Gündüz Kuşağı Simülasyonu</h2>
-<p>Kendi gündüz kuşağı programını sun: konukları seç, reytingleri yükselt, stüdyonu büyüt.</p>
-<p><a href="gizlilik.html">Gizlilik Politikası / Privacy Policy</a></p>
-</div>
-</div>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="#ust" aria-label="Burka Games">
+      <img class="logo-isaret" src="logo.svg" width="32" height="32" alt="">
+      <span>BURKA <b>GAMES</b></span>
+    </a>
+    <nav class="menu" aria-label="Menü">
+      <a href="#oyunlar"><span class="tr">Oyunlar</span><span class="en">Games</span></a>
+      <a href="#studyo"><span class="tr">Stüdyo</span><span class="en">Studio</span></a>
+      <a href="#iletisim"><span class="tr">İletişim</span><span class="en">Contact</span></a>
+    </nav>
+    <button class="dil" type="button" id="dil" aria-label="Dil / Language">
+      <span class="dil-tr">TR</span><span class="dil-en">EN</span>
+    </button>
+  </div>
+</header>
 
-<footer>İletişim: <a href="mailto:burakkuloglu52@gmail.com">burakkuloglu52@gmail.com</a></footer>
+<main id="ust">
+
+  <section class="giris">
+    <div class="isik isik-1" aria-hidden="true"></div>
+    <div class="isik isik-2" aria-hidden="true"></div>
+    <div class="kap giris-ic">
+      <p class="etiket"><span class="nokta"></span><span class="tr">Bağımsız oyun stüdyosu</span><span class="en">Independent game studio</span></p>
+      <h1>
+        <span class="tr">Küçük stüdyo,<br><em>büyük hikâyeler.</em></span>
+        <span class="en">Small studio,<br><em>big stories.</em></span>
+      </h1>
+      <p class="giris-yazi">
+        <span class="tr">Burka Games, Türkiye'den telefonlar için eğlenceli ve bol karakterli oyunlar yapan küçük bir ekip.</span>
+        <span class="en">Burka Games is a small team from Türkiye making fun, character-driven games for phones.</span>
+      </p>
+      <a class="dugme" href="#oyunlar"><span class="tr">Oyunumuzu gör</span><span class="en">See our game</span> <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="bolum" id="oyunlar">
+    <div class="kap">
+      <h2 class="baslik"><span class="tr">Oyunlar</span><span class="en">Games</span></h2>
+
+      <article class="oyun">
+        <div class="oyun-kapak">
+          <a href="gunduz-kusagi/"><img src="img/kapak.jpg" width="1024" height="500" alt="Gündüz Kuşağı Simülasyonu kapak görseli"></a>
+        </div>
+        <div class="oyun-bilgi">
+          <div class="oyun-sol">
+          <div class="oyun-ust">
+            <img class="oyun-ikon" src="ikon.png" width="72" height="72" alt="">
+            <div>
+              <h3><a href="gunduz-kusagi/">Gündüz Kuşağı Simülasyonu</a></h3>
+              <p class="oyun-tur"><span class="tr">Simülasyon · Android</span><span class="en">Simulation · Android</span></p>
+            </div>
+          </div>
+          <p>
+            <span class="tr">Kendi gündüz kuşağı programını sun! Masandaki dosyalardan birini seç, ekibini sahaya gönderip kanıt topla, akşam canlı yayına çık ve reytingi tavana vur. Kazandıkça stüdyonu büyüt, şehri keşfet.</span>
+            <span class="en">Host your own daytime TV show! Pick a case from your desk, send your team out to dig up evidence, go live in the evening and push the ratings through the roof. Grow your studio and explore the city as you earn.</span>
+          </p>
+          </div>
+          <div class="oyun-sag">
+          <ul class="ozellik">
+            <li><span class="i" aria-hidden="true">🎙️</span><span class="tr">Canlı yayında doğru soruyu sor, doğru kanıtı göster</span><span class="en">Ask the right question live, show the right evidence</span></li>
+            <li><span class="i" aria-hidden="true">🗂️</span><span class="tr">Yüzlerce farklı dosya ve konuk</span><span class="en">Hundreds of different cases and guests</span></li>
+            <li><span class="i" aria-hidden="true">🏙️</span><span class="tr">Banka, galeri, emlakçı ve AVM'li bir şehir</span><span class="en">A city with a bank, car dealer, real estate and a mall</span></li>
+            <li><span class="i" aria-hidden="true">🏆</span><span class="tr">İsteğe bağlı çevrimiçi sıralama ve sohbet</span><span class="en">Optional online leaderboard and chat</span></li>
+          </ul>
+          <div class="oyun-alt">
+            <a class="dugme" href="gunduz-kusagi/"><span class="tr">Oyunu incele</span><span class="en">Explore the game</span> <span aria-hidden="true">→</span></a>
+            <span class="rozet" aria-label="Yakında Google Play'de">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#34d399" d="M4 2.5v19l10-9.5z"/><path fill="#60a5fa" d="M4 2.5l13 7.4-3 2.6z"/><path fill="#f87171" d="M4 21.5l13-7.4-3-2.6z"/><path fill="#fbbf24" d="M17 9.9l3.2 1.8c.7.4.7 1.2 0 1.6L17 15.1 14 12.5z"/></svg>
+              <span><small><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></small><span class="tr">Google Play'de</span><span class="en">on Google Play</span></span>
+            </span>
+            <a class="kucuk-link" href="gizlilik.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a>
+          </div>
+          </div>
+        </div>
+      </article>
+
+      <h3 class="ara-baslik"><span class="tr">Oyundan kareler</span><span class="en">Screenshots</span></h3>
+      <div class="galeri" tabindex="0" aria-label="Ekran görüntüleri">
+        <figure><img src="img/canli-yayin.jpg" width="1280" height="720" loading="lazy" alt="Canlı yayın stüdyosu"><figcaption><span class="tr">Canlı yayın</span><span class="en">Live show</span></figcaption></figure>
+        <figure><img src="img/yapim-ofisi.jpg" width="1280" height="720" loading="lazy" alt="Yapım ofisinde günün dosyaları"><figcaption><span class="tr">Yapım ofisi</span><span class="en">Production office</span></figcaption></figure>
+        <figure><img src="img/ev.jpg" width="1280" height="720" loading="lazy" alt="Sunucunun evi"><figcaption><span class="tr">Ev</span><span class="en">Home</span></figcaption></figure>
+        <figure><img src="img/kanal-koridoru.jpg" width="1280" height="720" loading="lazy" alt="Kanal binası koridoru"><figcaption><span class="tr">Kanal binası</span><span class="en">TV building</span></figcaption></figure>
+        <figure><img src="img/sehir-haritasi.jpg" width="1280" height="720" loading="lazy" alt="Şehir haritası"><figcaption><span class="tr">Şehir haritası</span><span class="en">City map</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum bolum-koyu" id="studyo">
+    <div class="kap">
+      <h2 class="baslik"><span class="tr">Stüdyo</span><span class="en">Studio</span></h2>
+      <p class="genis-yazi">
+        <span class="tr">Burka Games, Türkiye'de kurulmuş küçük ve bağımsız bir oyun stüdyosu. Otobüste, molada ya da yatmadan önce birkaç dakikada açıp oynayabileceğin, Türkçe ve bizden hikâyeler anlatan oyunlar yapıyoruz.</span>
+        <span class="en">Burka Games is a small, independent game studio founded in Türkiye. We make games you can pick up for a few minutes on the bus, on a break or before bed, telling stories that feel close to home.</span>
+      </p>
+      <div class="kartlar">
+        <div class="kart">
+          <span class="kart-i" aria-hidden="true">🎬</span>
+          <h3><span class="tr">Bizden hikâyeler</span><span class="en">Stories from home</span></h3>
+          <p><span class="tr">Karakterler, mekânlar ve espriler tanıdık gelsin diye uğraşıyoruz.</span><span class="en">We want the characters, places and jokes to feel familiar.</span></p>
+        </div>
+        <div class="kart">
+          <span class="kart-i" aria-hidden="true">📱</span>
+          <h3><span class="tr">Her telefonda rahat</span><span class="en">Comfortable on any phone</span></h3>
+          <p><span class="tr">Küçük ekranda da büyük tablette de düzgün görünmesi için her ekranı tek tek deniyoruz.</span><span class="en">We test every screen so it looks right on small phones and big tablets alike.</span></p>
+        </div>
+        <div class="kart">
+          <span class="kart-i" aria-hidden="true">💬</span>
+          <h3><span class="tr">Oyuncuyu dinliyoruz</span><span class="en">We listen to players</span></h3>
+          <p><span class="tr">Gelen her öneri ve hata bildirimi okunuyor; güncellemeler buna göre şekilleniyor.</span><span class="en">Every suggestion and bug report gets read, and updates are shaped by them.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="iletisim">
+    <div class="kap">
+      <div class="iletisim">
+        <div>
+          <h2 class="baslik"><span class="tr">İletişim</span><span class="en">Contact</span></h2>
+          <p><span class="tr">Soru, öneri, hata bildirimi ya da iş birliği için bize yaz. Genelde birkaç gün içinde dönüyoruz.</span><span class="en">Questions, ideas, bug reports or business enquiries: drop us a line. We usually reply within a few days.</span></p>
+        </div>
+        <a class="dugme dugme-sari" href="mailto:burakkuloglu52@gmail.com">✉ burakkuloglu52@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
 </main>
+
+<footer class="alt">
+  <div class="kap alt-ic">
+    <span>© 2026 Burka Games</span>
+    <a href="gizlilik.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, b = document.getElementById('dil');
+  b.addEventListener('click', function () {
+    var en = !d.classList.contains('ingilizce');
+    d.classList.toggle('ingilizce', en);
+    d.lang = en ? 'en' : 'tr';
+    try { localStorage.setItem('dil', en ? 'en' : 'tr'); } catch (e) {}
+  });
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gündüz Kuşağı Simülasyonu · Burka Games</title>
+<meta name="description" content="Kendi gündüz kuşağı programını sun: dosyayı seç, ekibini sahaya gönder, kanıtı bul ve canlı yayında reytingi tavana vur. Yakında Google Play'de.">
+<meta name="theme-color" content="#0a1430">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gündüz Kuşağı Simülasyonu">
+<meta property="og:description" content="Dosyayı seç. Kanıtı bul. Yayına çık. Yakında Google Play'de.">
+<meta property="og:image" content="https://burakuloglu.github.io/img/kapak.jpg">
+<meta property="og:url" content="https://burakuloglu.github.io/gunduz-kusagi/">
+<link rel="icon" href="../ikon.png" type="image/png">
+<link rel="apple-touch-icon" href="../ikon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="oyun.css">
+<script>
+(function () {
+  var d = document.documentElement, l = null;
+  try { l = localStorage.getItem('dil'); } catch (e) {}
+  if (l === 'en') { d.lang = 'en'; d.classList.add('ingilizce'); }
+})();
+</script>
+</head>
+<body>
+
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="oyun-logo" href="../" title="Burka Games">
+      <img src="../ikon.png" width="40" height="40" alt="">
+      <span><b>Gündüz Kuşağı Simülasyonu</b><small>Burka Games</small></span>
+    </a>
+    <button class="dil" type="button" id="dil" aria-label="Dil / Language">
+      <span class="dil-tr">TR</span><span class="dil-en">EN</span>
+    </button>
+    <a class="ust-dugme" href="#indir"><span class="tr">Yakında</span><span class="en">Coming soon</span></a>
+  </div>
+</header>
+
+<main>
+
+  <section class="kahraman">
+    <div class="isik isik-1" aria-hidden="true"></div>
+    <div class="isik isik-2" aria-hidden="true"></div>
+    <div class="kap kahraman-ic">
+      <div class="kahraman-yazi">
+        <p class="ust-yazi"><span class="tr">Mahalle stüdyosundan reyting zirvesine</span><span class="en">From a tiny studio to the top of the ratings</span></p>
+        <h1>
+          <span class="tr">Dosyayı seç.<br>Kanıtı bul.<br><em>Yayına çık.</em></span>
+          <span class="en">Pick the case.<br>Find the proof.<br><em>Go live.</em></span>
+        </h1>
+        <p class="aciklama">
+          <span class="tr">Kendi gündüz kuşağı programının sunucusu sensin. Konukları dinle, yalanı yakala, seyirciyi ekrana kilitle.</span>
+          <span class="en">You are the host of your own daytime TV show. Listen to the guests, catch the lie and keep the audience glued to the screen.</span>
+        </p>
+        <div class="sayac">
+          <span class="sayac-ad"><span class="canli-nokta"></span><span class="tr">CANLI İZLEYİCİ</span><span class="en">LIVE VIEWERS</span></span>
+          <span class="sayac-sayi" id="sayac">1.284.392</span>
+          <span class="sayac-alt"><span class="tr">▲ her doğru soruda artıyor</span><span class="en">▲ grows with every right question</span></span>
+        </div>
+        <div class="indir-satir">
+          <span class="rozet" aria-label="Yakında Google Play'de">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#34d399" d="M4 2.5v19l10-9.5z"/><path fill="#60a5fa" d="M4 2.5l13 7.4-3 2.6z"/><path fill="#f87171" d="M4 21.5l13-7.4-3-2.6z"/><path fill="#fbbf24" d="M17 9.9l3.2 1.8c.7.4.7 1.2 0 1.6L17 15.1 14 12.5z"/></svg>
+            <span><small><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></small><span class="tr">Google Play'de</span><span class="en">on Google Play</span></span>
+          </span>
+        </div>
+        <p class="not"><span class="tr">Android · Türkçe · Şu an kapalı testte</span><span class="en">Android · Turkish · Currently in closed testing</span></p>
+      </div>
+      <div class="kahraman-gorsel">
+        <div class="cihaz"><img src="../img/canli-yayin.jpg" width="1280" height="720" alt="Canlı yayın stüdyosu: sunucu ve konuk karşı karşıya"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ozellik-sira">
+    <div class="kap satir">
+      <div class="cihaz"><img src="../img/yapim-ofisi.jpg" width="1280" height="720" loading="lazy" alt="Yapım ofisinde günün dosyaları"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Yapım ofisi · Dosyalar</span><span class="en">Production office · Cases</span></p>
+        <h2><span class="tr">Her sabah masanda yeni dosyalar</span><span class="en">New cases on your desk every morning</span></h2>
+        <p><span class="tr">Komik, aile, dolandırıcılık… Her dosyanın konukları, sırları ve zorluğu farklı. Birini seç, akşamki yayının konusu o olsun.</span><span class="en">Comedy, family drama, scams… Every case has its own guests, secrets and difficulty. Pick one and make it tonight's show.</span></p>
+        <ul class="cipler">
+          <li><span class="tr">Yüzlerce dosya</span><span class="en">Hundreds of cases</span></li>
+          <li><span class="tr">Gizli dosyalar</span><span class="en">Hidden cases</span></li>
+          <li><span class="tr">Zorluk seviyeleri</span><span class="en">Difficulty levels</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="kap satir ters">
+      <div class="cihaz"><img src="../img/arastirma.jpg" width="1280" height="720" loading="lazy" alt="Araştırma ekranı: ekip seçimi ve araştırma hakları"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Araştırma · Kanıt</span><span class="en">Research · Evidence</span></p>
+        <h2><span class="tr">Ekibini sahaya gönder</span><span class="en">Send your team into the field</span></h2>
+        <p><span class="tr">Avukat, saha muhabiri, sosyal medya ekibi… Araştırma hakkını akıllıca kullan. Bulduğun her kanıt, canlı yayında yeni bir hamle açar.</span><span class="en">Lawyers, field reporters, a social media team… Spend your research wisely. Every piece of evidence unlocks a new move on air.</span></p>
+        <ul class="cipler">
+          <li><span class="tr">Saha takibi</span><span class="en">Tailing</span></li>
+          <li><span class="tr">Kazı ve arama</span><span class="en">Digging &amp; searching</span></li>
+          <li><span class="tr">Telefon görüşmeleri</span><span class="en">Phone calls</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="kap satir">
+      <div class="cihaz"><img src="../img/canli-yayin-2.jpg" width="1280" height="720" loading="lazy" alt="Canlı yayında konuşma seçenekleri"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Canlı yayın</span><span class="en">Live show</span></p>
+        <h2><span class="tr">Doğru anda doğru soruyu sor</span><span class="en">Ask the right question at the right time</span></h2>
+        <p><span class="tr">Konuklar lafı döndürür, seyirci heyecanlanır, reji kulağına bağırır. Kanıtı tam zamanında göster, reytingi tavana vur.</span><span class="en">Guests dodge, the audience gasps, the director yells in your ear. Drop the evidence at the perfect moment and send the ratings sky-high.</span></p>
+        <ul class="cipler">
+          <li><span class="tr">Kanıt kullan</span><span class="en">Use evidence</span></li>
+          <li><span class="tr">Reji odası</span><span class="en">Control room</span></li>
+          <li><span class="tr">Rakip kanal</span><span class="en">Rival channel</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="kap satir ters">
+      <div class="cihaz"><img src="../img/sehir-haritasi.jpg" width="1280" height="720" loading="lazy" alt="Şehir haritası"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Şehir</span><span class="en">The city</span></p>
+        <h2><span class="tr">Kanalın dışında koca bir şehir</span><span class="en">A whole city outside the studio</span></h2>
+        <p><span class="tr">Bankadan kredi çek, galeriden araba, emlakçıdan ev al. AVM'de alışveriş yap, kuaförde ve spor salonunda kendine bak.</span><span class="en">Take out a loan, buy a car and a house, go shopping at the mall, and look after yourself at the hairdresser and the gym.</span></p>
+        <ul class="cipler">
+          <li><span class="tr">Banka</span><span class="en">Bank</span></li>
+          <li><span class="tr">Oto galeri</span><span class="en">Car dealer</span></li>
+          <li><span class="tr">Emlakçı</span><span class="en">Real estate</span></li>
+          <li>AVM<span class="en"> · Mall</span></li>
+          <li><span class="tr">Kuaför</span><span class="en">Hairdresser</span></li>
+          <li><span class="tr">Spor salonu</span><span class="en">Gym</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum bolum-koyu">
+    <div class="kap">
+      <p class="ust-yazi"><span class="tr">Mini oyunlar</span><span class="en">Mini games</span></p>
+      <h2 class="buyuk"><span class="tr">Sadece yayın değil,<br>bir sürü mini oyun</span><span class="en">Not just the show:<br>lots of mini games</span></h2>
+      <p class="bolum-aciklama"><span class="tr">Her biri kendi ekranı ve kurallarıyla. Kazandıkça dosyanda yeni kanıtlar açılır.</span><span class="en">Each with its own screen and rules. Win them to unlock new evidence for your case.</span></p>
+      <div class="mini-izgara">
+        <figure class="mini"><img src="../img/mini/saha-takip.jpg" width="932" height="430" loading="lazy" alt=""><figcaption><b><span class="tr">Saha takibi</span><span class="en">Tailing</span></b><span class="tr">Şüpheliyi fark ettirmeden izle.</span><span class="en">Follow the suspect without being seen.</span></figcaption></figure>
+        <figure class="mini"><img src="../img/mini/saha-kazi.jpg" width="932" height="430" loading="lazy" alt=""><figcaption><b><span class="tr">Kazı</span><span class="en">Digging</span></b><span class="tr">Bahçede gömülü olanı bul.</span><span class="en">Find what's buried in the garden.</span></figcaption></figure>
+        <figure class="mini"><img src="../img/mini/makyaj.jpg" width="932" height="430" loading="lazy" alt=""><figcaption><b><span class="tr">Makyaj odası</span><span class="en">Make-up room</span></b><span class="tr">Yayından önce kameraya hazırlan.</span><span class="en">Get camera-ready before the show.</span></figcaption></figure>
+        <figure class="mini"><img src="../img/mini/reji.jpg" width="932" height="430" loading="lazy" alt=""><figcaption><b><span class="tr">Reji odası</span><span class="en">Control room</span></b><span class="tr">Doğru kamerayı doğru anda kes.</span><span class="en">Cut to the right camera at the right time.</span></figcaption></figure>
+        <figure class="mini"><img src="../img/mini/adliye.jpg" width="932" height="430" loading="lazy" alt=""><figcaption><b><span class="tr">Adliye</span><span class="en">Courthouse</span></b><span class="tr">İfadelerdeki çelişkiyi yakala.</span><span class="en">Spot the contradictions in testimony.</span></figcaption></figure>
+        <figure class="mini"><img src="../img/mini/spor.jpg" width="932" height="430" loading="lazy" alt=""><figcaption><b><span class="tr">Spor salonu</span><span class="en">Gym</span></b><span class="tr">Zamanlamayı tuttur, formda kal.</span><span class="en">Nail the timing and stay in shape.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum">
+    <div class="kap">
+      <p class="ust-yazi"><span class="tr">Neler var?</span><span class="en">What's inside?</span></p>
+      <h2 class="buyuk"><span class="tr">Stüdyonun her köşesi senin</span><span class="en">Every corner of the studio is yours</span></h2>
+      <div class="ozellik-izgara">
+        <div><span class="oi">📈</span><b><span class="tr">Reyting yarışı</span><span class="en">Ratings race</span></b><p><span class="tr">Rakip kanalın programını reytingde geç.</span><span class="en">Beat the rival channel's show in the ratings.</span></p></div>
+        <div><span class="oi">👥</span><b><span class="tr">Ekip ve stüdyo</span><span class="en">Team &amp; studio</span></b><p><span class="tr">Ekibini büyüt, stüdyonu yükselt.</span><span class="en">Grow your crew, upgrade your studio.</span></p></div>
+        <div><span class="oi">📱</span><b><span class="tr">Sosyal medya</span><span class="en">Social media</span></b><p><span class="tr">Takipçi topla, reklam bas.</span><span class="en">Gain followers, run promos.</span></p></div>
+        <div><span class="oi">⚖️</span><b><span class="tr">Karakol ve adliye</span><span class="en">Police &amp; court</span></b><p><span class="tr">Emniyetten destek al, duruşmaya gir.</span><span class="en">Get police support, attend hearings.</span></p></div>
+        <div><span class="oi">☕</span><b><span class="tr">Ev hayatı</span><span class="en">Home life</span></b><p><span class="tr">Kahve, yemek, kestirme: enerjini topla.</span><span class="en">Coffee, cooking, naps: recharge your energy.</span></p></div>
+        <div><span class="oi">🚗</span><b><span class="tr">Lüks hayat</span><span class="en">The good life</span></b><p><span class="tr">Ev, araba ve mağaza alışverişi.</span><span class="en">Houses, cars and shopping sprees.</span></p></div>
+        <div><span class="oi">🎁</span><b><span class="tr">Günlük ödüller</span><span class="en">Daily rewards</span></b><p><span class="tr">Ödül salonunda her gün yeni hediye.</span><span class="en">A new gift every day at the reward hall.</span></p></div>
+        <div><span class="oi">☁️</span><b><span class="tr">Bulut kaydı</span><span class="en">Cloud save</span></b><p><span class="tr">Telefon değişse de ilerlemen kalır.</span><span class="en">Keep your progress when you switch phones.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum bolum-koyu cevrimici">
+    <div class="kap">
+      <p class="ust-yazi"><span class="tr">Çevrimiçi · İsteğe bağlı</span><span class="en">Online · Optional</span></p>
+      <h2 class="buyuk"><span class="tr">Diğer sunucularla yarış</span><span class="en">Compete with other hosts</span></h2>
+      <p class="bolum-aciklama"><span class="tr">İstersen sıralamaya katıl: reytingde ve servette zirveye çık, genel sohbete yaz, arkadaş ekle.</span><span class="en">Join the leaderboard if you like: climb to the top in ratings and wealth, chat with everyone and add friends.</span></p>
+      <ul class="cipler buyuk-cip">
+        <li><span class="tr">🏆 Reyting sıralaması</span><span class="en">🏆 Ratings leaderboard</span></li>
+        <li><span class="tr">💰 Servet ligi</span><span class="en">💰 Wealth league</span></li>
+        <li><span class="tr">💬 Genel sohbet</span><span class="en">💬 Public chat</span></li>
+        <li><span class="tr">🤝 Arkadaşlık ve özel mesaj</span><span class="en">🤝 Friends &amp; private messages</span></li>
+        <li><span class="tr">🎮 Google Play Games</span><span class="en">🎮 Google Play Games</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="kapanis" id="indir">
+    <div class="kap kapanis-ic">
+      <div>
+        <h2><span class="tr">Stüdyo hazır, <em>yayına az kaldı!</em></span><span class="en">The studio is ready. <em>We're almost on air!</em></span></h2>
+        <p><span class="tr">Oyun şu an kapalı testte. Google Play'de yayına girince indirme bağlantısı burada olacak.</span><span class="en">The game is in closed testing right now. The download link will appear here once it's live on Google Play.</span></p>
+      </div>
+      <span class="rozet rozet-buyuk" aria-label="Yakında Google Play'de">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#34d399" d="M4 2.5v19l10-9.5z"/><path fill="#60a5fa" d="M4 2.5l13 7.4-3 2.6z"/><path fill="#f87171" d="M4 21.5l13-7.4-3-2.6z"/><path fill="#fbbf24" d="M17 9.9l3.2 1.8c.7.4.7 1.2 0 1.6L17 15.1 14 12.5z"/></svg>
+        <span><small><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></small><span class="tr">Google Play'de</span><span class="en">on Google Play</span></span>
+      </span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="alt">
+  <div class="kap alt-ic">
+    <span>© 2026 <a href="../">Burka Games</a></span>
+    <span class="alt-linkler">
+      <a href="mailto:burakkuloglu52@gmail.com"><span class="tr">İletişim</span><span class="en">Contact</span></a>
+      <a href="../gizlilik.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, b = document.getElementById('dil');
+  b.addEventListener('click', function () {
+    var en = !d.classList.contains('ingilizce');
+    d.classList.toggle('ingilizce', en);
+    d.lang = en ? 'en' : 'tr';
+    try { localStorage.setItem('dil', en ? 'en' : 'tr'); } catch (e) {}
+  });
+  var s = document.getElementById('sayac'), n = 1284392;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  setInterval(function () {
+    n += Math.floor(Math.random() * 37) + 3;
+    s.textContent = n.toLocaleString('tr-TR');
+  }, 140);
+})();
+</script>
+</body>
+</html>
