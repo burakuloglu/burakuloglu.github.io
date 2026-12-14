@@ -108,3 +108,11 @@
   .ozellik-izgara p { font-size: 13px; }
   .kapanis { padding: 56px 0; }
 }
+
+/* tanıtım videosu */
+.tanitim .kap { text-align: center; }
+.tanitim .ust-yazi { justify-content: center; }
+.video-cihaz { max-width: 960px; margin: 0 auto; }
+.video-cihaz video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 16px; background: #050a1c; }
+.video-not { margin: 14px 0 0; color: var(--soluk); font-size: 14px; }
+@media (max-width: 640px) { .video-cihaz video { border-radius: 11px; } }
