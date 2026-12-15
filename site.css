@@ -149,3 +149,8 @@ h1 em { font-style: normal; color: var(--sari); }
 .dugme-ikincil { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.28); box-shadow: none; margin-left: 10px; }
 .dugme-ikincil:hover { border-color: rgba(255,255,255,0.6); }
 @media (max-width: 640px) { .dugme-ikincil { margin: 10px 0 0; } }
+
+/* ikinci oyun kartı */
+.oyun-ikinci { margin-top: 56px; }
+.oyun-ikinci .oyun-kapak img { aspect-ratio: 1024 / 500; object-fit: cover; object-position: 50% 60%; }
+@media (max-width: 640px) { .oyun-ikinci { margin-top: 40px; } }

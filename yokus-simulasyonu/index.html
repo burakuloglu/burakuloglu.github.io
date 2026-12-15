@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === "http:" && /(^|\.)burkagames\.com$/.test(location.hostname)) location.replace("https:" + location.href.slice(5));</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yokuş Simülasyonu · Burka Games</title>
+<meta name="description" content="Mahallenin en dik yokuşu seni bekliyor: balkondan çek, ÇIKAR mı ÇIKAMAZ mı tahmin et, direksiyona geç! 22 araba, gerçekçi sürüş ve Sonsuz Yokuş. Yakında Google Play'de.">
+<meta name="theme-color" content="#0e1a2b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yokuş Simülasyonu">
+<meta property="og:description" content="Balkondan çek, tahmin et, direksiyona geç! Yakında Google Play'de.">
+<meta property="og:image" content="https://burkagames.com/img/yokus/balkon-tahmin.jpg">
+<meta property="og:url" content="https://burkagames.com/yokus-simulasyonu/">
+<link rel="icon" href="../img/yokus/ikon.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/yokus/ikon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="oyun.css">
+<script>
+(function () {
+  var d = document.documentElement, l = null;
+  try { l = localStorage.getItem('dil'); } catch (e) {}
+  if (l === 'en') { d.lang = 'en'; d.classList.add('ingilizce'); }
+})();
+</script>
+</head>
+<body class="yokus">
+
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="oyun-logo" href="../" title="Burka Games">
+      <img src="../img/yokus/ikon.png" width="40" height="40" alt="">
+      <span><b>Yokuş Simülasyonu</b><small>Burka Games</small></span>
+    </a>
+    <button class="dil" type="button" id="dil" aria-label="Dil / Language">
+      <span class="dil-tr">TR</span><span class="dil-en">EN</span>
+    </button>
+    <a class="ust-dugme" href="#indir"><span class="tr">Yakında</span><span class="en">Coming soon</span></a>
+  </div>
+</header>
+
+<main>
+
+  <section class="kahraman">
+    <div class="isik isik-1" aria-hidden="true"></div>
+    <div class="isik isik-2" aria-hidden="true"></div>
+    <div class="kap kahraman-ic">
+      <div class="kahraman-yazi">
+        <p class="ust-yazi"><span class="tr">Mahallenin en dik yokuşu</span><span class="en">The steepest hill in the neighbourhood</span></p>
+        <h1>
+          <span class="tr">Balkondan çek.<br>Tahmin et.<br><em>Direksiyona geç.</em></span>
+          <span class="en">Film it.<br>Call it.<br><em>Take the wheel.</em></span>
+        </h1>
+        <p class="aciklama">
+          <span class="tr">Yokuşun dibine gelen her araba için karar senin: ÇIKAR mı, ÇIKAMAZ mı? Şoför "Abi sen bir dene!" derse direksiyon sende.</span>
+          <span class="en">Every car that reaches the foot of the hill, you call it: will it make it or not? If the driver says "Bro, you try!", the wheel is yours.</span>
+        </p>
+        <div class="sayac">
+          <span class="sayac-ad"><span class="canli-nokta"></span><span class="tr">İZLENME</span><span class="en">VIEWS</span></span>
+          <span class="sayac-sayi" id="sayac">18.204</span>
+          <span class="sayac-alt"><span class="tr">▲ her doğru tahminde artıyor</span><span class="en">▲ grows with every right call</span></span>
+        </div>
+        <div class="indir-satir">
+          <span class="rozet" aria-label="Yakında Google Play'de">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#34d399" d="M4 2.5v19l10-9.5z"/><path fill="#60a5fa" d="M4 2.5l13 7.4-3 2.6z"/><path fill="#f87171" d="M4 21.5l13-7.4-3-2.6z"/><path fill="#fbbf24" d="M17 9.9l3.2 1.8c.7.4.7 1.2 0 1.6L17 15.1 14 12.5z"/></svg>
+            <span><small><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></small><span class="tr">Google Play'de</span><span class="en">on Google Play</span></span>
+          </span>
+        </div>
+        <p class="not"><span class="tr">Android · Ücretsiz · Türkçe</span><span class="en">Android · Free · Turkish</span></p>
+      </div>
+      <div class="kahraman-gorsel">
+        <div class="cihaz"><img src="../img/yokus/ana-menu.jpg" width="1280" height="720" alt="Yokuş Simülasyonu ana menüsü: mahalle yokuşu ve arabalar"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ozellik-sira">
+    <div class="kap satir">
+      <div class="cihaz"><img src="../img/yokus/balkon-tahmin.jpg" width="1280" height="720" loading="lazy" alt="Balkondan çekim ve tahmin ekranı"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Balkondan çekim · Tahmin</span><span class="en">Balcony filming · Predictions</span></p>
+        <h2><span class="tr">ÇIKAR mı, ÇIKAMAZ mı?</span><span class="en">Will it make it or not?</span></h2>
+        <p><span class="tr">Karşı apartmanın balkonundan telefonla çekiyorsun. Şoför tipine, yolcu sayısına, lastiğe ve havaya bak; seyirci anketini ve canlı yorumları oku, kararını ver. Doğru bildikçe izlenme ve takipçi gelir.</span><span class="en">You film from the balcony across the street. Check the driver, the passengers, the tyres and the weather, read the audience poll and live comments, then make your call. Every right call brings views and followers.</span></p>
+        <ul class="cipler">
+          <li><span class="tr">Şoför ipuçları</span><span class="en">Driver clues</span></li>
+          <li><span class="tr">Seyirci anketi</span><span class="en">Audience poll</span></li>
+          <li><span class="tr">Canlı yorumlar</span><span class="en">Live comments</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="kap satir ters">
+      <div class="cihaz"><img src="../img/yokus/abi-sen-cik.jpg" width="1280" height="720" loading="lazy" alt="Taksi yokuşta patinaj yaparak kalkıyor, işçi GEÇ işareti veriyor"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">"Abi sen çık!"</span><span class="en">"Bro, you drive!"</span></p>
+        <h2><span class="tr">Yokuşta kalan arabayı sen sür</span><span class="en">Drive the car that got stuck</span></h2>
+        <p><span class="tr">Gerçekçi sürüş fiziği: motor devri, debriyaj, vites, el freni, patinaj ve stop etme. Yolun ortasında işçi "DUR" derse dur, "GEÇ" deyince rampa kalkışını yap. Otomatik ya da manuel vites, sen seç.</span><span class="en">Realistic driving physics: revs, clutch, gears, handbrake, wheelspin and stalling. If a road worker says "STOP", stop, then pull away on the slope when he says "GO". Automatic or manual gears, your choice.</span></p>
+        <ul class="cipler">
+          <li><span class="tr">Debriyaj ve vites</span><span class="en">Clutch &amp; gears</span></li>
+          <li><span class="tr">El freni</span><span class="en">Handbrake</span></li>
+          <li><span class="tr">Yol çalışması</span><span class="en">Road works</span></li>
+          <li><span class="tr">Güneş, yağmur, kar</span><span class="en">Sun, rain, snow</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="kap satir">
+      <div class="cihaz"><img src="../img/yokus/gun-finali.jpg" width="1280" height="720" loading="lazy" alt="Günün finali: yokuş fethedildi, üç yıldız"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Günün finali</span><span class="en">Day finale</span></p>
+        <h2><span class="tr">Gün sonunda yokuşu kendi arabanla fethet</span><span class="en">End the day by conquering the hill yourself</span></h2>
+        <p><span class="tr">Günü kendi arabanla bitir: ne kadar hızlı ve stop etmeden çıkarsan o kadar yıldız, izlenme, para ve takipçi.</span><span class="en">Finish the day in your own car: the faster you climb without stalling, the more stars, views, money and followers you earn.</span></p>
+        <ul class="cipler">
+          <li><span class="tr">3 yıldız</span><span class="en">3 stars</span></li>
+          <li><span class="tr">İzlenme ve takipçi</span><span class="en">Views &amp; followers</span></li>
+          <li><span class="tr">Para kazan</span><span class="en">Earn money</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="kap satir ters">
+      <div class="cihaz"><img src="../img/yokus/sonsuz-yokus.jpg" width="1280" height="720" loading="lazy" alt="Sonsuz Yokuş: 159 metre, yüzde 22 eğim"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Sonsuz Yokuş</span><span class="en">Endless Hill</span></p>
+        <h2><span class="tr">Kaç metre çıkabilirsin?</span><span class="en">How far can you climb?</span></h2>
+        <p><span class="tr">Gittikçe dikleşen, bitmeyen bir yokuş. Kaç metre çıkarsan o kadar para kazanırsın; rekorunla dünya sıralamasında Google Play Games adınla yarış.</span><span class="en">A never-ending hill that keeps getting steeper. The higher you climb, the more you earn; take your record to the world leaderboard under your Google Play Games name.</span></p>
+        <ul class="cipler">
+          <li><span class="tr">Gittikçe dikleşen eğim</span><span class="en">Ever-steeper slope</span></li>
+          <li><span class="tr">Dünya sıralaması</span><span class="en">World leaderboard</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum bolum-koyu" id="garaj">
+    <div class="kap">
+      <p class="ust-yazi"><span class="tr">Garaj</span><span class="en">Garage</span></p>
+      <h2 class="buyuk"><span class="tr">22 araba, hepsi bizden</span><span class="en">22 cars to collect</span></h2>
+      <p class="bolum-aciklama"><span class="tr">Minik şehir arabasından taksiye, minibüsten 4x4'e, spor coupe'den lüks SUV'a. Garajda motor, lastik, debriyaj ve hafifletme yükseltmeleri. Tüm marka ve modeller tamamen hayal ürünü.</span><span class="en">From a tiny city car to a taxi, a minibus, 4x4s, a sports coupe and a luxury SUV. Upgrade the engine, tyres, clutch and weight in the garage. Every make and model is entirely fictional.</span></p>
+      <div class="garaj-ust">
+        <div class="cihaz"><img src="../img/yokus/garaj.jpg" width="1280" height="720" loading="lazy" alt="Garaj ekranı: Asil GT Coupe ve yükseltmeler"></div>
+      </div>
+      <div class="araba-izgara">
+        <figure class="araba"><img src="../img/yokus/arabalar/serce.webp" width="480" height="180" loading="lazy" alt="Pırpır 1.3 Dizel"><figcaption><b>Pırpır 1.3 Dizel</b><span class="araba-bilgi"><span class="tr">Önden çekiş · Dizel</span><span class="en">Front-wheel drive · Diesel</span></span><span class="araba-fiyat"><span class="tr">Başlangıç arabası</span><span class="en">Starter car</span></span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/minik.webp" width="480" height="180" loading="lazy" alt="Minik 1.0"><figcaption><b>Minik 1.0</b><span class="araba-bilgi"><span class="tr">Önden çekiş · Benzin</span><span class="en">Front-wheel drive · Petrol</span></span><span class="araba-fiyat">₺1.500</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/klasik.webp" width="480" height="180" loading="lazy" alt="Emektar 1.6"><figcaption><b>Emektar 1.6</b><span class="araba-bilgi"><span class="tr">Arkadan itiş · Benzin</span><span class="en">Rear-wheel drive · Petrol</span></span><span class="araba-fiyat">₺2.500</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/kivilcim.webp" width="480" height="180" loading="lazy" alt="Kıvılcım 1.6 Benzin"><figcaption><b>Kıvılcım 1.6 Benzin</b><span class="araba-bilgi"><span class="tr">Önden çekiş · Benzin</span><span class="en">Front-wheel drive · Petrol</span></span><span class="araba-fiyat">₺3.500</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/aile.webp" width="480" height="180" loading="lazy" alt="Göçmen Station 1.5 Dizel"><figcaption><b>Göçmen Station 1.5 Dizel</b><span class="araba-bilgi"><span class="tr">Önden çekiş · Dizel</span><span class="en">Front-wheel drive · Diesel</span></span><span class="araba-fiyat">₺4.500</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/hamal.webp" width="480" height="180" loading="lazy" alt="Hamal Panelvan 1.6 Dizel"><figcaption><b>Hamal Panelvan 1.6 Dizel</b><span class="araba-bilgi"><span class="tr">Önden çekiş · Dizel</span><span class="en">Front-wheel drive · Diesel</span></span><span class="araba-fiyat">₺5.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/minik_s.webp" width="480" height="180" loading="lazy" alt="Minik Sport 1.4 Turbo"><figcaption><b>Minik Sport 1.4 Turbo</b><span class="araba-bilgi"><span class="tr">Önden çekiş · Benzin</span><span class="en">Front-wheel drive · Petrol</span></span><span class="araba-fiyat">₺6.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/minibus.webp" width="480" height="180" loading="lazy" alt="Mahalle Minibüsü"><figcaption><b>Mahalle Minibüsü</b><span class="araba-bilgi"><span class="tr">Arkadan itiş · Dizel</span><span class="en">Rear-wheel drive · Diesel</span></span><span class="araba-fiyat">₺6.500</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/taksi.webp" width="480" height="180" loading="lazy" alt="Sarı Bey Taksi 1.6 Dizel"><figcaption><b>Sarı Bey Taksi 1.6 Dizel</b><span class="araba-bilgi"><span class="tr">Önden çekiş · Dizel</span><span class="en">Front-wheel drive · Diesel</span></span><span class="araba-fiyat">₺7.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/kivilcim_rs.webp" width="480" height="180" loading="lazy" alt="Kıvılcım RS 2.0 Turbo"><figcaption><b>Kıvılcım RS 2.0 Turbo</b><span class="araba-bilgi"><span class="tr">Önden çekiş · Benzin</span><span class="en">Front-wheel drive · Petrol</span></span><span class="araba-fiyat">₺8.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/pikap.webp" width="480" height="180" loading="lazy" alt="Yaban Pikap 2.5"><figcaption><b>Yaban Pikap 2.5</b><span class="araba-bilgi"><span class="tr">Arkadan itiş · Dizel</span><span class="en">Rear-wheel drive · Diesel</span></span><span class="araba-fiyat">₺9.500</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/aile_4x4.webp" width="480" height="180" loading="lazy" alt="Göçmen Station 4x4"><figcaption><b>Göçmen Station 4x4</b><span class="araba-bilgi"><span class="tr">4 çeker · Dizel</span><span class="en">All-wheel drive · Diesel</span></span><span class="araba-fiyat">₺12.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/dagci.webp" width="480" height="180" loading="lazy" alt="Dağcı 4x4"><figcaption><b>Dağcı 4x4</b><span class="araba-bilgi"><span class="tr">4 çeker · Dizel</span><span class="en">All-wheel drive · Diesel</span></span><span class="araba-fiyat">₺14.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/hamal_4x4.webp" width="480" height="180" loading="lazy" alt="Hamal 4x4 Şantiye"><figcaption><b>Hamal 4x4 Şantiye</b><span class="araba-bilgi"><span class="tr">4 çeker · Dizel</span><span class="en">All-wheel drive · Diesel</span></span><span class="araba-fiyat">₺15.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/klasik_v8.webp" width="480" height="180" loading="lazy" alt="Emektar V8 Kas"><figcaption><b>Emektar V8 Kas</b><span class="araba-bilgi"><span class="tr">Arkadan itiş · Benzin</span><span class="en">Rear-wheel drive · Petrol</span></span><span class="araba-fiyat">₺16.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/baron.webp" width="480" height="180" loading="lazy" alt="Baron 3.0d Sedan"><figcaption><b>Baron 3.0d Sedan</b><span class="araba-bilgi"><span class="tr">Arkadan itiş · Dizel</span><span class="en">Rear-wheel drive · Diesel</span></span><span class="araba-fiyat">₺18.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/pikap_4x4.webp" width="480" height="180" loading="lazy" alt="Yaban 4x4 Çift Kabin"><figcaption><b>Yaban 4x4 Çift Kabin</b><span class="araba-bilgi"><span class="tr">4 çeker · Dizel</span><span class="en">All-wheel drive · Diesel</span></span><span class="araba-fiyat">₺20.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/asil.webp" width="480" height="180" loading="lazy" alt="Asil GT Coupe"><figcaption><b>Asil GT Coupe</b><span class="araba-bilgi"><span class="tr">Arkadan itiş · Benzin</span><span class="en">Rear-wheel drive · Petrol</span></span><span class="araba-fiyat">₺26.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/baron_m.webp" width="480" height="180" loading="lazy" alt="Baron 4.4 Sport"><figcaption><b>Baron 4.4 Sport</b><span class="araba-bilgi"><span class="tr">Arkadan itiş · Benzin</span><span class="en">Rear-wheel drive · Petrol</span></span><span class="araba-fiyat">₺32.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/hukumdar.webp" width="480" height="180" loading="lazy" alt="Hükümdar X Lüks SUV"><figcaption><b>Hükümdar X Lüks SUV</b><span class="araba-bilgi"><span class="tr">4 çeker · Dizel</span><span class="en">All-wheel drive · Diesel</span></span><span class="araba-fiyat">₺40.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/asil_r.webp" width="480" height="180" loading="lazy" alt="Asil R Pist"><figcaption><b>Asil R Pist</b><span class="araba-bilgi"><span class="tr">4 çeker · Benzin</span><span class="en">All-wheel drive · Petrol</span></span><span class="araba-fiyat">₺48.000</span></figcaption></figure>
+        <figure class="araba"><img src="../img/yokus/arabalar/hukumdar_v8.webp" width="480" height="180" loading="lazy" alt="Hükümdar X V8 Uzun"><figcaption><b>Hükümdar X V8 Uzun</b><span class="araba-bilgi"><span class="tr">4 çeker · Benzin</span><span class="en">All-wheel drive · Petrol</span></span><span class="araba-fiyat">₺60.000<span class="tr"> veya 250 reklam</span><span class="en"> or 250 ads</span></span></figcaption></figure>
+      </div>
+      <p class="araba-not"><span class="tr">Fiyatlar oyun içi parayla. En pahalı araba 250 ödüllü reklam izleyerek de alınabilir.</span><span class="en">Prices are in in-game money. The most expensive car can also be unlocked by watching 250 rewarded ads.</span></p>
+    </div>
+  </section>
+
+  <section class="bolum">
+    <div class="kap">
+      <p class="ust-yazi"><span class="tr">Neler var?</span><span class="en">What's inside?</span></p>
+      <h2 class="buyuk"><span class="tr">Yokuşun her derdi burada</span><span class="en">Every hill struggle, all in one</span></h2>
+      <div class="ozellik-izgara">
+        <div><span class="oi">📱</span><b><span class="tr">Balkondan tahmin</span><span class="en">Balcony predictions</span></b><p><span class="tr">ÇIKAR / ÇIKAMAZ, ipuçları ve seyirci anketi.</span><span class="en">Make it or not, with clues and an audience poll.</span></p></div>
+        <div><span class="oi">🚗</span><b><span class="tr">"Abi sen çık!"</span><span class="en">"Bro, you drive!"</span></b><p><span class="tr">Yokuşta kalan arabayı sen sür.</span><span class="en">Drive the car that got stuck.</span></p></div>
+        <div><span class="oi">🕹️</span><b><span class="tr">Gerçekçi sürüş</span><span class="en">Realistic driving</span></b><p><span class="tr">Debriyaj, vites, el freni, patinaj.</span><span class="en">Clutch, gears, handbrake, wheelspin.</span></p></div>
+        <div><span class="oi">🚧</span><b><span class="tr">Yol çalışması ve hava</span><span class="en">Road works &amp; weather</span></b><p><span class="tr">DUR-GEÇ, güneş, yağmur ve kar.</span><span class="en">Stop-and-go, sun, rain and snow.</span></p></div>
+        <div><span class="oi">🏎️</span><b><span class="tr">22 araba</span><span class="en">22 cars</span></b><p><span class="tr">Garajda yükseltmeler.</span><span class="en">With garage upgrades.</span></p></div>
+        <div><span class="oi">⛰️</span><b><span class="tr">Sonsuz Yokuş</span><span class="en">Endless Hill</span></b><p><span class="tr">Kaç metre çıkarsan o kadar para.</span><span class="en">The higher you climb, the more you earn.</span></p></div>
+        <div><span class="oi">🏆</span><b><span class="tr">Dünya sıralaması</span><span class="en">World leaderboard</span></b><p><span class="tr">Google Play Games ile yarış.</span><span class="en">Compete with Google Play Games.</span></p></div>
+        <div><span class="oi">☁️</span><b><span class="tr">Bulut kayıt</span><span class="en">Cloud save</span></b><p><span class="tr">Telefon değişse de ilerlemen kalır.</span><span class="en">Keep your progress on a new phone.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kapanis" id="indir">
+    <div class="kap kapanis-ic">
+      <div>
+        <h2><span class="tr">Yokuş seni bekliyor, <em>çok yakında!</em></span><span class="en">The hill is waiting. <em>Coming soon!</em></span></h2>
+        <p><span class="tr">Oyun ücretsiz; isteğe bağlı ödüllü reklamlar ve uygulama içi satın almalar var. Google Play'e çıkınca indirme bağlantısı burada olacak.</span><span class="en">The game is free, with optional rewarded ads and in-app purchases. The download link will appear here once it's on Google Play.</span></p>
+      </div>
+      <span class="rozet rozet-buyuk" aria-label="Yakında Google Play'de">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#34d399" d="M4 2.5v19l10-9.5z"/><path fill="#60a5fa" d="M4 2.5l13 7.4-3 2.6z"/><path fill="#f87171" d="M4 21.5l13-7.4-3-2.6z"/><path fill="#fbbf24" d="M17 9.9l3.2 1.8c.7.4.7 1.2 0 1.6L17 15.1 14 12.5z"/></svg>
+        <span><small><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></small><span class="tr">Google Play'de</span><span class="en">on Google Play</span></span>
+      </span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="alt">
+  <div class="kap alt-ic">
+    <span>© 2026 <a href="../">Burka Games</a></span>
+    <span class="alt-linkler">
+      <a href="mailto:burakkuloglu52@gmail.com"><span class="tr">İletişim</span><span class="en">Contact</span></a>
+      <a href="../yokus-gizlilik.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, b = document.getElementById('dil');
+  b.addEventListener('click', function () {
+    var en = !d.classList.contains('ingilizce');
+    d.classList.toggle('ingilizce', en);
+    d.lang = en ? 'en' : 'tr';
+    try { localStorage.setItem('dil', en ? 'en' : 'tr'); } catch (e) {}
+  });
+  var s = document.getElementById('sayac'), n = 18204;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  setInterval(function () {
+    n += Math.floor(Math.random() * 9) + 1;
+    s.textContent = n.toLocaleString('tr-TR');
+  }, 260);
+})();
+</script>
+</body>
+</html>
