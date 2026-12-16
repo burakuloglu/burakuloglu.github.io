@@ -18,8 +18,8 @@
 <ul>
 <li>Hesap açman gerekmez. Adını, e-postanı veya telefon numaranı istemeyiz.</li>
 <li>Oyun kaydın kendi cihazında tutulur. Google Play Games'e giriş yaptıysan bir kopyası da senin Google hesabında saklanır. Bu kopya bize gönderilmez.</li>
-<li>Kendi sunucumuz yoktur. Oyun verini bize ait hiçbir sunucuya göndermeyiz.</li>
 <li>Google Play Games'e giriş isteğe bağlıdır. Giriş yaparsan dünya sıralamasında Play Games adınla görünürsün.</li>
+<li>Oyunda isteğe bağlı bir genel sohbet vardır. Sohbete yazarsan mesajın, Play Games adınla birlikte Google Firebase'de tutulur. Sohbette yalnızca son 50 mesaj saklanır; eskiler kendiliğinden silinir.</li>
 <li>Oyunda reklam vardır: izlemeyi senin seçtiğin ödüllü reklamlar ve ara sıra çıkan geçiş reklamları. Reklamları Google AdMob gösterir ve cihaz bilgisi kullanabilir.</li>
 <li>Satın almalar Google Play üzerinden yapılır. Ödeme bilgilerini biz hiç görmeyiz.</li>
 </ul>
@@ -29,9 +29,23 @@
 
 <h2>2. Google Play Games (isteğe bağlı)</h2>
 <p>Google Play Games'e giriş yapmak isteğe bağlıdır. Giriş yaparsan oyun yalnızca Play Games <b>görünen adını</b> ve <b>oyuncu kimliğini</b> kullanır. E-postanı veya Google hesap adını almaz. Bu bilgileri seni oyunda tanımak ve dünya sıralamasında (Google Play Games liderlik tablosu) skorunu Play Games adınla göstermek için kullanırız. Liderlik tablosunu Google işletir; skorların ve Play Games adın orada diğer oyunculara görünebilir. Play Games adını ve profil görünürlüğünü Play Games uygulamasının ayarlarından değiştirebilirsin. Play Games'in kendi kuralları için <a href="https://policies.google.com/privacy?hl=tr" rel="noopener">Google Gizlilik Politikası</a>'na bakabilirsin.</p>
-<p><b>Bulut kaydı (Google Play Games, kayıtlı oyunlar):</b> Giriş yaptıysan oyun ilerlemenin bir kopyası Google Play Games'in kayıtlı oyunlar özelliğiyle senin Google hesabında, Google Drive'daki gizli uygulama klasöründe saklanır. Böylece telefon değiştirdiğinde ya da oyunu yeniden yüklediğinde kaldığın yerden devam edebilirsin. Bu kopyayı Google saklar; bizim sunucumuza gelmez, çünkü bu oyun için kendi sunucumuz yoktur. Giriş yapmadan oynarsan bulut kaydı tutulmaz.</p>
+<p><b>Bulut kaydı (Google Play Games, kayıtlı oyunlar):</b> Giriş yaptıysan oyun ilerlemenin bir kopyası Google Play Games'in kayıtlı oyunlar özelliğiyle senin Google hesabında, Google Drive'daki gizli uygulama klasöründe saklanır. Böylece telefon değiştirdiğinde ya da oyunu yeniden yüklediğinde kaldığın yerden devam edebilirsin. Bu kopyayı Google saklar; bize gönderilmez. Giriş yapmadan oynarsan bulut kaydı tutulmaz.</p>
 
-<h2>3. Reklamlar (Google AdMob)</h2>
+<h2>3. Genel sohbet (isteğe bağlı)</h2>
+<p>Oyunda tüm oyuncuların yazabildiği tek bir genel sohbet odası vardır. Sohbeti kullanmak isteğe bağlıdır. Mesajları okumak için giriş gerekmez; yazmak için Google Play Games'e giriş yapman gerekir.</p>
+<p><b>Mesaj yazarsan saklananlar:</b></p>
+<ul>
+<li>Play Games görünen adın (mesajın yanında diğer oyunculara görünür),</li>
+<li>mesajının metni (en fazla 120 karakter),</li>
+<li>mesajın gönderildiği zaman,</li>
+<li>cihazına özel, rastgele oluşturulan anonim bir kimlik. Bu kimlik Firebase Authentication'ın anonim girişiyle oluşturulur; e-posta, telefon numarası veya Google hesap bilgisi içermez.</li>
+</ul>
+<p><b>Nerede ve ne kadar süre:</b> Bu bilgiler Google Firebase (Cloud Firestore) hizmetinde, Avrupa Birliği'ndeki sunucularda (europe-west3, Frankfurt) tutulur. Sohbette yalnızca son 50 mesaj saklanır; yeni bir mesaj gelince en eski mesaj kalıcı olarak silinir. Firebase, hizmeti sunabilmek için IP adresi gibi teknik bilgileri de işleyebilir; ayrıntılar için <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase gizlilik ve güvenlik sayfasına</a> bakabilirsin.</p>
+<p><b>Ne için kullanılır:</b> Mesajlar yalnızca oyunun içinde, sohbet odasında diğer oyunculara gösterilir. Sohbet verileri reklam veya analiz için kullanılmaz; satılmaz ve üçüncü kişilerle paylaşılmaz.</p>
+<p><b>Güvenlik:</b> Küfür, hakaret, link, telefon numarası, e-posta veya sosyal medya adresi içeren mesajlar cihazındaki süzgeçle gönderilmeden engellenir; başkalarından gelen uygunsuz mesajlar da sana gösterilmez. Mesaj gönderme hızı sınırlıdır. Bir mesaja dokunup <b>"Sessize al"</b> dersen o oyuncunun mesajlarını artık görmezsin; sessize aldığın oyuncuların listesi yalnızca cihazında tutulur. <b>"Şikayet et"</b> dersen şikayet eden ve şikayet edilen oyuncunun anonim kimliği, şikayet edilen oyuncunun adı ve mesaj metni bize iletilir. Şikayetleri yalnızca geliştirici inceler. Kuralları çiğneyen kimlikler sohbetten engellenir.</p>
+<p>Sohbette kişisel bilgilerini (gerçek adın, telefonun, adresin, şifren gibi) paylaşma.</p>
+
+<h2>4. Reklamlar (Google AdMob)</h2>
 <p>Oyun, ücretsiz kalabilmek için Google AdMob ile iki tür reklam gösterir:</p>
 <ul>
 <li><b>Ödüllü reklamlar:</b> yalnızca sen izlemeyi seçtiğinde çıkar; karşılığında oyun içi ödül alırsın.</li>
@@ -40,26 +54,27 @@
 <p>AdMob; reklam kimliği, IP adresi, cihaz modeli, işletim sistemi, dil ve reklamlarla etkileşim gibi bilgileri reklam göstermek, ölçmek ve kötüye kullanımı önlemek için toplayabilir. Bu bilgiler Google tarafından işlenir.</p>
 <p>Reklam kimliğini cihazının ayarlarından (Google → Reklamlar) sıfırlayabilir veya silebilirsin. Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites?hl=tr" rel="noopener">Google, iş ortaklarının sitelerini veya uygulamalarını kullandığınızda verileri nasıl kullanır</a> ve <a href="https://policies.google.com/privacy?hl=tr" rel="noopener">Google Gizlilik Politikası</a>.</p>
 
-<h2>4. Uygulama içi satın alma (Google Play)</h2>
+<h2>5. Uygulama içi satın alma (Google Play)</h2>
 <p>Oyundaki isteğe bağlı satın almalar Google Play Faturalandırma ile yapılır. Ödeme bilgilerin Google tarafından işlenir; biz bunları görmeyiz ve saklamayız. Oyun, satın aldığın ürünü sana verebilmek için yalnızca satın alma kaydını cihazında tutar.</p>
 
-<h2>5. Toplamadığımız bilgiler</h2>
-<p>Bu oyun için kendi sunucumuz yoktur ve Firebase gibi bir veritabanı hizmeti kullanmayız. Yukarıda anlatılan Google hizmetleri (Play Games, AdMob, Google Play Faturalandırma) dışında oyun verini hiçbir yere göndermeyiz. Bilgilerini satmayız.</p>
+<h2>6. Toplamadığımız bilgiler</h2>
+<p>Oyun kaydın, ilerlemen ve satın alımların bize ait bir sunucuya gönderilmez. Firebase'i yalnızca genel sohbet için kullanırız (3. bölüm). Yukarıda anlatılan Google hizmetleri (Play Games, Firebase, AdMob, Google Play Faturalandırma) dışında oyun verini hiçbir yere göndermeyiz. Bilgilerini satmayız.</p>
 
-<h2>6. Çocuklar</h2>
-<p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve bilerek 13 yaşından küçüklerden kişisel bilgi toplamayız. Böyle bir durumu fark edersen bize yaz, gerekeni yaparız.</p>
+<h2>7. Çocuklar</h2>
+<p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve bilerek 13 yaşından küçüklerden kişisel bilgi toplamayız. Sohbet kuralları kişisel bilgi paylaşılmamasını ister. Böyle bir durumu fark edersen bize yaz, gerekeni yaparız.</p>
 
-<h2 id="sil">7. Hakların ve verilerini silme</h2>
+<h2 id="sil">8. Hakların ve verilerini silme</h2>
 <p><b>Yokuş Simülasyonu (Burka Games) verilerini silmek için:</b> oyunda <b>Ayarlar → Hesap → "Hesabımı sil"</b> düğmesine bas. Bu işlem, Google hesabındaki bulut kaydını ve telefonundaki oyun kaydını kalıcı olarak siler. Satın alımların ve Google hesabın silinmez. Dünya sıralamasındaki skorunu Google Play Games uygulamasının ayarlarından silebilirsin.</p>
-<p>Oyuna artık erişemiyorsan ya da başka bir isteğin varsa burakkuloglu52@gmail.com adresine "Veri silme" konulu bir e-posta at. Kendi sunucumuz olmadığı için bizde senin hakkında saklanan bir bilgi yoktur; verilerini nasıl sileceğini sana adım adım anlatırız. Cihazındaki oyun verilerini, oyunu silerek ya da uygulama verilerini temizleyerek istediğin zaman silebilirsin. Google hesabındaki kayıtlı oyun kopyasını Google Play Games uygulamasının ayarlarından ya da Google Drive'da Ayarlar → Uygulamaları yönet bölümünden de silebilirsin.</p>
+<p><b>Sohbet mesajların:</b> Genel sohbete yazdığın mesajlar bu düğmeyle silinmez. Sohbette yalnızca son 50 mesaj tutulduğu için yeni mesajlar geldikçe kendiliğinden kalıcı olarak silinirler. Daha erken silinmelerini istersen burakkuloglu52@gmail.com adresine "Veri silme" konulu bir e-posta at; Play Games adını ve mesajı yaklaşık ne zaman yazdığını belirt.</p>
+<p>Oyuna artık erişemiyorsan ya da başka bir isteğin varsa yine aynı adrese yaz. Oyun kaydın bizde tutulmaz; bizde yalnızca hâlâ son 50 mesaj içindeyse sohbet mesajların ve varsa şikayet kayıtları bulunabilir. Verilerini nasıl sileceğini sana adım adım anlatırız. Cihazındaki oyun verilerini, oyunu silerek ya da uygulama verilerini temizleyerek istediğin zaman silebilirsin. Google hesabındaki kayıtlı oyun kopyasını Google Play Games uygulamasının ayarlarından ya da Google Drive'da Ayarlar → Uygulamaları yönet bölümünden de silebilirsin.</p>
 
-<h2>8. Öneri ve hata bildirimi</h2>
+<h2>9. Öneri ve hata bildirimi</h2>
 <p>Oyundan öneri ya da hata bildirmek için e-posta gönderebilirsin. Bu durumda e-posta adresini ve yazdıklarını yalnızca sana cevap vermek ve oyunu düzeltmek için kullanırız.</p>
 
-<h2>9. Değişiklikler</h2>
+<h2>10. Değişiklikler</h2>
 <p>Bu politikayı zaman zaman güncelleyebiliriz. Güncel hali her zaman bu sayfadadır ve yukarıdaki tarih değişir.</p>
 
-<h2>10. İletişim</h2>
+<h2>11. İletişim</h2>
 <p>Burka Games · <a href="mailto:burakkuloglu52@gmail.com">burakkuloglu52@gmail.com</a></p>
 
 <hr id="en">
@@ -73,8 +88,8 @@
 <ul>
 <li>No account is needed. We do not ask for your name, email or phone number.</li>
 <li>Your game save is kept on your device. If you are signed in to Google Play Games, a copy is also stored in your own Google account. This copy is not sent to us.</li>
-<li>We do not run our own server. We do not send your game data to any server of ours.</li>
 <li>Signing in to Google Play Games is optional. If you sign in, you appear on the world leaderboard under your Play Games name.</li>
+<li>The Game has an optional general chat. If you write in it, your message is stored in Google Firebase together with your Play Games name. Only the last 50 messages are kept; older ones are deleted automatically.</li>
 <li>The Game shows ads served by Google AdMob, which may use device information: rewarded ads you choose to watch, and occasional interstitial ads.</li>
 <li>Purchases are handled by Google Play. We never see your payment details.</li>
 </ul>
@@ -84,9 +99,23 @@
 
 <h2>2. Google Play Games (optional)</h2>
 <p>Signing in to Google Play Games is optional. If you sign in, the Game only uses your Play Games <b>display name</b> and <b>player ID</b>. It does not receive your email or Google account name. We use them to recognise you in the Game and to show your score on the world leaderboard (a Google Play Games leaderboard) under your Play Games name. The leaderboard is run by Google; your scores and Play Games name may be visible to other players there. You can change your Play Games name and profile visibility in the Play Games app settings. For Play Games' own rules, see the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
-<p><b>Cloud save (Google Play Games saved games):</b> if you are signed in, a copy of your game progress is stored in your own Google account, in a hidden app folder in Google Drive, using the Google Play Games saved games feature. This lets you continue where you left off after changing phones or reinstalling. Google stores this copy; it does not reach us, because we do not run our own server for this Game. If you play without signing in, no cloud save is kept.</p>
+<p><b>Cloud save (Google Play Games saved games):</b> if you are signed in, a copy of your game progress is stored in your own Google account, in a hidden app folder in Google Drive, using the Google Play Games saved games feature. This lets you continue where you left off after changing phones or reinstalling. Google stores this copy; it is not sent to us. If you play without signing in, no cloud save is kept.</p>
 
-<h2>3. Advertising (Google AdMob)</h2>
+<h2>3. General chat (optional)</h2>
+<p>The Game has a single general chat room that all players can write in. Using the chat is optional. You can read messages without signing in; to write, you must be signed in to Google Play Games.</p>
+<p><b>What is stored if you write a message:</b></p>
+<ul>
+<li>your Play Games display name (shown to other players next to your message),</li>
+<li>the text of your message (up to 120 characters),</li>
+<li>the time the message was sent,</li>
+<li>a random anonymous ID specific to your device. It is created with Firebase Authentication anonymous sign-in and contains no email, phone number or Google account information.</li>
+</ul>
+<p><b>Where and for how long:</b> this data is stored in Google Firebase (Cloud Firestore) on servers in the European Union (europe-west3, Frankfurt). Only the last 50 chat messages are kept; when a new message arrives, the oldest one is permanently deleted. To provide the service, Firebase may also process technical information such as your IP address; see <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy and security</a> for details.</p>
+<p><b>What it is used for:</b> messages are only shown to other players in the chat room inside the Game. Chat data is not used for advertising or analytics, and it is not sold or shared with third parties.</p>
+<p><b>Safety:</b> messages containing swearing, insults, links, phone numbers, email addresses or social media handles are blocked by a filter on your device before they are sent, and inappropriate messages from others are not shown to you. The message rate is limited. You can tap a message to <b>"Sessize al" (Mute)</b> a player; your mute list is kept only on your device. If you choose <b>"Şikayet et" (Report)</b>, the anonymous IDs of the reporting and reported players, the reported player's name and the message text are sent to us. Only the developer reviews reports. IDs that break the rules are blocked from the chat.</p>
+<p>Do not share personal information (such as your real name, phone number, address or password) in the chat.</p>
+
+<h2>4. Advertising (Google AdMob)</h2>
 <p>To stay free, the Game shows two kinds of ads through Google AdMob:</p>
 <ul>
 <li><b>Rewarded ads:</b> only shown when you choose to watch them, in exchange for an in-game reward.</li>
@@ -95,26 +124,27 @@
 <p>AdMob may collect information such as your advertising ID, IP address, device model, operating system, language and ad interactions to serve and measure ads and to prevent fraud. This information is processed by Google.</p>
 <p>You can reset or delete your advertising ID in your device settings (Google → Ads). More information: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
 
-<h2>4. In-app purchases (Google Play)</h2>
+<h2>5. In-app purchases (Google Play)</h2>
 <p>Optional purchases are processed by Google Play Billing. Your payment details are handled by Google; we do not see or store them. To deliver what you bought, the Game only keeps a record of the purchase on your device.</p>
 
-<h2>5. What we do not collect</h2>
-<p>We do not run our own server for this Game and do not use a database service such as Firebase. Apart from the Google services described above (Play Games, AdMob, Google Play Billing), we do not send your game data anywhere. We do not sell your information.</p>
+<h2>6. What we do not collect</h2>
+<p>Your game save, progress and purchases are not sent to any server of ours. We use Firebase only for the general chat (section 3). Apart from the Google services described above (Play Games, Firebase, AdMob, Google Play Billing), we do not send your game data anywhere. We do not sell your information.</p>
 
-<h2>6. Children</h2>
-<p>The Game is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe this has happened, contact us and we will act on it.</p>
+<h2>7. Children</h2>
+<p>The Game is not directed at children under 13, and we do not knowingly collect personal information from them. The chat rules ask players not to share personal information. If you believe this has happened, contact us and we will act on it.</p>
 
-<h2 id="delete">7. Your rights and deleting your data</h2>
+<h2 id="delete">8. Your rights and deleting your data</h2>
 <p><b>To delete your Yokuş Simülasyonu (Burka Games) data:</b> in the Game, open <b>Ayarlar (Settings) → Hesap (Account) → "Hesabımı sil" (Delete my account)</b>. This permanently deletes the cloud save in your Google account and the game save on your phone. Your purchases and your Google account are not deleted. You can remove your world leaderboard score in the Google Play Games app settings.</p>
-<p>If you can no longer open the Game or have any other request, email burakkuloglu52@gmail.com with the subject "Data deletion". Because we do not run our own server, we hold no data about you; we will walk you through deleting your data step by step. You can delete the Game's data on your device at any time by uninstalling it or clearing its app data. You can also delete the saved-game copy in your Google account from the Google Play Games app settings or in Google Drive under Settings → Manage apps.</p>
+<p><b>Your chat messages:</b> messages you wrote in the general chat are not deleted by this button. Because only the last 50 messages are kept, they are permanently deleted automatically as new messages arrive. If you want them removed sooner, email burakkuloglu52@gmail.com with the subject "Data deletion", and include your Play Games name and roughly when you wrote the message.</p>
+<p>If you can no longer open the Game or have any other request, write to the same address. We do not hold your game save; the only data we may hold is your chat messages, if they are still among the last 50, and any report records. We will walk you through deleting your data step by step. You can delete the Game's data on your device at any time by uninstalling it or clearing its app data. You can also delete the saved-game copy in your Google account from the Google Play Games app settings or in Google Drive under Settings → Manage apps.</p>
 
-<h2>8. Feedback and bug reports</h2>
+<h2>9. Feedback and bug reports</h2>
 <p>You can send ideas or bug reports from the Game by email. In that case we only use your email address and what you write to reply to you and to improve the Game.</p>
 
-<h2>9. Changes</h2>
+<h2>10. Changes</h2>
 <p>We may update this policy from time to time. The current version is always on this page, with the date above updated.</p>
 
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>Burka Games · <a href="mailto:burakkuloglu52@gmail.com">burakkuloglu52@gmail.com</a></p>
 </main>
 </body>
