@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>if (location.protocol === "http:" && /(^|\.)burkagames\.com$/.test(location.hostname)) location.replace("https:" + location.href.slice(5));</script>
+<script>if (/\.html$/.test(location.pathname) && history.replaceState) history.replaceState(null, "", location.pathname.slice(0, -5) + location.search + location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hesap Silme · Burka Games</title>
 <meta name="description" content="Burka Games oyunlarında hesabını ve oyun verilerini silme: oyun içinden ya da silme isteği formuyla.">
@@ -172,7 +173,7 @@
         </form>
         <p class="hs-not"><span class="tr">E-posta uygulaman açılmazsa</span><span class="en">If your email app does not open, write to</span> <a href="mailto:burakkuloglu52@gmail.com?subject=Veri%20silme">burakkuloglu52@gmail.com</a><span class="tr"> adresine "Veri silme" konulu bir e-posta gönder.</span><span class="en"> with the subject "Data deletion".</span></p>
       </div>
-    <p class="hs-not"><span class="tr">Tüm seçenekler ve hakların için:</span><span class="en">For all options and your rights, see</span> <a href="veri-silme.html"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a> · <a href="gizlilik-politikasi.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></p>
+    <p class="hs-not"><span class="tr">Tüm seçenekler ve hakların için:</span><span class="en">For all options and your rights, see</span> <a href="veri-silme"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a> · <a href="gizlilik-politikasi"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></p>
   </div>
 </main>
 
@@ -192,10 +193,10 @@
     <div class="alt-sutun">
       <h4><span class="tr">Yasal</span><span class="en">Legal</span></h4>
       <ul>
-        <li><a href="gizlilik-politikasi.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></li>
-        <li><a href="kullanim-kosullari.html"><span class="tr">Kullanım Koşulları</span><span class="en">Terms of Use</span></a></li>
-        <li><a href="cerez-politikasi.html"><span class="tr">Çerez Politikası</span><span class="en">Cookie Policy</span></a></li>
-        <li><a href="veri-silme.html"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a></li>
+        <li><a href="gizlilik-politikasi"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></li>
+        <li><a href="kullanim-kosullari"><span class="tr">Kullanım Koşulları</span><span class="en">Terms of Use</span></a></li>
+        <li><a href="cerez-politikasi"><span class="tr">Çerez Politikası</span><span class="en">Cookie Policy</span></a></li>
+        <li><a href="veri-silme"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a></li>
       </ul>
     </div>
     <div class="alt-sutun">
@@ -207,7 +208,7 @@
   </div>
   <div class="kap alt-son">
     <span>© 2026 Burka Games</span>
-    <a href="hesap-silme.html"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></a>
+    <a href="hesap-silme"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></a>
   </div>
 </footer>
 

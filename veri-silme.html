@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>if (location.protocol === "http:" && /(^|\.)burkagames\.com$/.test(location.hostname)) location.replace("https:" + location.href.slice(5));</script>
+<script>if (/\.html$/.test(location.pathname) && history.replaceState) history.replaceState(null, "", location.pathname.slice(0, -5) + location.search + location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kullanıcı Verilerinin Silinmesi · Burka Games</title>
 <meta name="description" content="Burka Games veri silme talebi: oyunlardaki verilerini nasıl silebileceğin.">
@@ -67,11 +68,11 @@
       <div class="yan-kutu">
         <h4><span class="tr">Yasal metinler</span><span class="en">Legal</span></h4>
         <ul>
-          <li><a href="gizlilik-politikasi.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></li>
-          <li><a href="kullanim-kosullari.html"><span class="tr">Kullanım Koşulları</span><span class="en">Terms of Use</span></a></li>
-          <li><a href="cerez-politikasi.html"><span class="tr">Çerez Politikası</span><span class="en">Cookie Policy</span></a></li>
-          <li><a href="veri-silme.html" aria-current="page"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a></li>
-          <li><a href="hesap-silme.html"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></a></li>
+          <li><a href="gizlilik-politikasi"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></li>
+          <li><a href="kullanim-kosullari"><span class="tr">Kullanım Koşulları</span><span class="en">Terms of Use</span></a></li>
+          <li><a href="cerez-politikasi"><span class="tr">Çerez Politikası</span><span class="en">Cookie Policy</span></a></li>
+          <li><a href="veri-silme" aria-current="page"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a></li>
+          <li><a href="hesap-silme"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></a></li>
         </ul>
       </div>
     </aside>
@@ -80,7 +81,7 @@
       <div class="cagri">
         <div><b><span class="tr">Oyuncu hesabını mı silmek istiyorsun?</span><span class="en">Want to delete your player account?</span></b>
         <span><span class="tr">Oyundaki hesabını ve ona bağlı verileri Hesap Silme sayfasından silebilirsin.</span><span class="en">You can delete your in-game account and its data on the Account Deletion page.</span></span></div>
-        <a class="dugme" href="hesap-silme.html"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span> <span aria-hidden="true">→</span></a>
+        <a class="dugme" href="hesap-silme"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span> <span aria-hidden="true">→</span></a>
       </div>
       <section id="iletisim">
         <h2><span class="no">01</span><span class="tr">Geliştirici ve iletişim bilgileri</span><span class="en">Developer and contact details</span></h2>
@@ -103,15 +104,15 @@
         <h2><span class="no">02</span><span class="tr">Silme talebi nasıl iletilir?</span><span class="en">How to send a deletion request</span></h2>
         <div class="blok-tr">
           <ul>
-          <li><b>Oyunun içinden:</b> Ayarlar › Hesap › "Hesabımı sil". Adımlar <a href="hesap-silme.html">Hesap Silme</a> sayfasında.</li>
-          <li><b>Form ile:</b> <a href="hesap-silme.html#form">Hesap Silme</a> sayfasındaki formu doldur; e-posta uygulamanda hazır bir mesaj açılır.</li>
+          <li><b>Oyunun içinden:</b> Ayarlar › Hesap › "Hesabımı sil". Adımlar <a href="hesap-silme">Hesap Silme</a> sayfasında.</li>
+          <li><b>Form ile:</b> <a href="hesap-silme#form">Hesap Silme</a> sayfasındaki formu doldur; e-posta uygulamanda hazır bir mesaj açılır.</li>
           <li><b>E-posta ile:</b> <a href="mailto:burakkuloglu52@gmail.com">burakkuloglu52@gmail.com</a> adresine "Veri silme" konulu bir e-posta gönder. Oyunun adını ve Google Play Games oyuncu adını yaz.</li>
           </ul>
         </div>
         <div class="blok-en">
           <ul>
-          <li><b>In the game:</b> Ayarlar (Settings) › Hesap (Account) › "Hesabımı sil" (Delete my account). Steps are on the <a href="hesap-silme.html">Account Deletion</a> page.</li>
-          <li><b>With the form:</b> fill in the form on the <a href="hesap-silme.html#form">Account Deletion</a> page; a ready-made message opens in your email app.</li>
+          <li><b>In the game:</b> Ayarlar (Settings) › Hesap (Account) › "Hesabımı sil" (Delete my account). Steps are on the <a href="hesap-silme">Account Deletion</a> page.</li>
+          <li><b>With the form:</b> fill in the form on the <a href="hesap-silme#form">Account Deletion</a> page; a ready-made message opens in your email app.</li>
           <li><b>By email:</b> send an email with the subject "Data deletion" to <a href="mailto:burakkuloglu52@gmail.com">burakkuloglu52@gmail.com</a>, including the game name and your Google Play Games player name.</li>
           </ul>
         </div>
@@ -125,7 +126,7 @@
           <h3>Yokuş Simülasyonu</h3>
           <p><b>Silinir:</b> Google hesabındaki bulut kaydı ve telefondaki oyun kaydı. Bu oyun için kendi sunucumuz yoktur; bizde senin hakkında saklanan bilgi bulunmaz.</p>
           <p><b>Silinmez:</b> Google hesabın ve satın alımların. Dünya sıralamasındaki skorunu Google Play Games uygulamasının ayarlarından silebilirsin.</p>
-          <p>Ayrıntılar: <a href="gizlilik.html#sil">Gündüz Kuşağı gizlilik politikası</a> · <a href="yokus-gizlilik.html#sil">Yokuş Simülasyonu gizlilik politikası</a></p>
+          <p>Ayrıntılar: <a href="gizlilik#sil">Gündüz Kuşağı gizlilik politikası</a> · <a href="yokus-gizlilik#sil">Yokuş Simülasyonu gizlilik politikası</a></p>
         </div>
         <div class="blok-en">
           <h3>Gündüz Kuşağı Simülasyonu</h3>
@@ -134,7 +135,7 @@
           <h3>Yokuş Simülasyonu</h3>
           <p><b>Deleted:</b> the cloud save in your Google account and the game save on your phone. We do not run our own server for this game, so we hold no data about you.</p>
           <p><b>Not deleted:</b> your Google account and purchases. You can remove your world leaderboard score in the Google Play Games app settings.</p>
-          <p>Details: <a href="gizlilik.html#delete">Gündüz Kuşağı privacy policy</a> · <a href="yokus-gizlilik.html#delete">Yokuş Simülasyonu privacy policy</a></p>
+          <p>Details: <a href="gizlilik#delete">Gündüz Kuşağı privacy policy</a> · <a href="yokus-gizlilik#delete">Yokuş Simülasyonu privacy policy</a></p>
         </div>
       </section>
       <section id="sure">
@@ -203,10 +204,10 @@
     <div class="alt-sutun">
       <h4><span class="tr">Yasal</span><span class="en">Legal</span></h4>
       <ul>
-        <li><a href="gizlilik-politikasi.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></li>
-        <li><a href="kullanim-kosullari.html"><span class="tr">Kullanım Koşulları</span><span class="en">Terms of Use</span></a></li>
-        <li><a href="cerez-politikasi.html"><span class="tr">Çerez Politikası</span><span class="en">Cookie Policy</span></a></li>
-        <li><a href="veri-silme.html"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a></li>
+        <li><a href="gizlilik-politikasi"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></li>
+        <li><a href="kullanim-kosullari"><span class="tr">Kullanım Koşulları</span><span class="en">Terms of Use</span></a></li>
+        <li><a href="cerez-politikasi"><span class="tr">Çerez Politikası</span><span class="en">Cookie Policy</span></a></li>
+        <li><a href="veri-silme"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a></li>
       </ul>
     </div>
     <div class="alt-sutun">
@@ -218,7 +219,7 @@
   </div>
   <div class="kap alt-son">
     <span>© 2026 Burka Games</span>
-    <a href="hesap-silme.html"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></a>
+    <a href="hesap-silme"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></a>
   </div>
 </footer>
 
