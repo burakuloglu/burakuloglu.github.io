@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === "http:" && /(^|\.)burkagames\.com$/.test(location.hostname)) location.replace("https:" + location.href.slice(5));</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hesap Silme · Burka Games</title>
+<meta name="description" content="Burka Games oyunlarında hesabını ve oyun verilerini silme: oyun içinden ya da silme isteği formuyla.">
+<meta name="theme-color" content="#0a1430">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="logo-180.png" type="image/png">
+<link rel="apple-touch-icon" href="logo-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="yasal.css">
+<script>
+(function () {
+  var d = document.documentElement, l = null;
+  try { l = localStorage.getItem('dil'); } catch (e) {}
+  if (l === 'en') { d.lang = 'en'; d.classList.add('ingilizce'); }
+})();
+</script>
+</head>
+<body>
+
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="./" aria-label="Burka Games">
+      <img class="logo-isaret" src="logo.svg" width="32" height="32" alt="">
+      <span>BURKA <b>GAMES</b></span>
+    </a>
+    <nav class="menu" aria-label="Menü">
+      <a href="./#oyunlar"><span class="tr">Oyunlar</span><span class="en">Games</span></a>
+      <a href="./#studyo"><span class="tr">Stüdyo</span><span class="en">Studio</span></a>
+      <a href="./#iletisim"><span class="tr">İletişim</span><span class="en">Contact</span></a>
+    </nav>
+    <button class="dil" type="button" id="dil" aria-label="Dil / Language">
+      <span class="dil-tr">TR</span><span class="dil-en">EN</span>
+    </button>
+  </div>
+</header>
+<main>
+  <section class="yasal-bas">
+    <div class="kap">
+      <p class="yasal-etiket"><span class="tr">Yasal</span><span class="en">Legal</span></p>
+      <h1><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></h1>
+      <p><span class="tr">Oyundaki hesabını ve ona bağlı verileri nasıl sileceğin. Önce oyununu seç.</span><span class="en">How to delete your in-game account and its data. Choose your game first.</span></p>
+      <div class="hs-secim" role="group" aria-label="Oyun seç">
+        <button type="button" data-sec="gunduz" aria-pressed="true"><img src="ikon.png" width="30" height="30" alt="">Gündüz Kuşağı</button>
+        <button type="button" data-sec="yokus" aria-pressed="false"><img src="img/yokus/ikon.png" width="30" height="30" alt="">Yokuş Simülasyonu</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="kap hs-alan">
+    <div class="hs-oyun" data-oyun="gunduz">
+      <div class="hs-kart">
+        <h2><span class="hs-ikon " aria-hidden="true">📱</span><span class="tr">Oyun İçinden Silme</span><span class="en">Delete in the Game</span></h2>
+        <ol class="adimlar blok-tr">
+          <li>Oyunu aç ve <b>Ayarlar › Hesap</b> bölümüne gir (Google Play Games ile giriş yapmış olmalısın).</li>
+          <li><b>"Hesabımı sil"</b> seçeneğine dokun ve iki kez onayla.</li>
+        </ol>
+        <ol class="adimlar blok-en">
+          <li>Open the game and go to <b>Ayarlar (Settings) › Hesap (Account)</b> (you must be signed in with Google Play Games).</li>
+          <li>Tap <b>"Hesabımı sil"</b> (Delete my account) and confirm twice.</li>
+        </ol>
+        <p class="hs-not"><span class="tr">Google'a giriş yapmadan oynadıysan sıralama kaydını Medya Kulesi › sıralama ekranındaki "Sıralamadan çık" ile silebilirsin. Oyuna erişemiyorsan ya da oyunu sildiysen aşağıdaki formu kullan.</span><span class="en">If you play without signing in to Google, you can delete your ranking record with "Sıralamadan çık" (Leave the ranking) on the Medya Kulesi ranking screen. If you can't open the game or have uninstalled it, use the form below.</span></p>
+      </div>
+      <div class="hs-iki">
+      <div class="hs-kart">
+        <h2><span class="hs-ikon kirmizi" aria-hidden="true">🗑️</span><span class="tr">Silinen Veriler</span><span class="en">Data Deleted</span></h2>
+        <ul class="hs-liste blok-tr">
+          <li>Google hesabındaki oyun kaydın (bulut kayıt)</li>
+          <li>Telefondaki oyun kaydın ve kayıt geçmişin</li>
+          <li>Sıralama kaydın: Play Games oyuncu adı, reyting, servet ve profil bilgileri</li>
+          <li>Arkadaşlıkların ve hızlı sohbet mesajın</li>
+          <li>Talep edersen genel sohbet ve özel mesajların</li>
+        </ul>
+        <ul class="hs-liste blok-en">
+          <li>The game save in your Google account (cloud save)</li>
+          <li>The game save and save history on your phone</li>
+          <li>Your ranking record: Play Games player name, rating, wealth and profile details</li>
+          <li>Your friendships and quick-chat message</li>
+          <li>On request, your general-chat and private messages</li>
+        </ul>
+      </div>
+      <div class="hs-kart">
+        <h2><span class="hs-ikon yesil" aria-hidden="true">🔒</span><span class="tr">Silinmeyen Veriler</span><span class="en">Data Kept</span></h2>
+        <ul class="hs-liste blok-tr">
+          <li>Google hesabın: oyun onu silmez, yalnızca oyunun verilerini siler.</li>
+          <li>Google Play'den yaptığın satın alımlar: silinmez ve yeniden yüklenebilir.</li>
+          <li>Gönderdiğin şikayetler, kuralların uygulanması ve kötüye kullanımın önlenmesi için saklanabilir.</li>
+        </ul>
+        <ul class="hs-liste blok-en">
+          <li>Your Google account: the game does not delete it, only the game's data.</li>
+          <li>Purchases made on Google Play: they are not deleted and can be restored.</li>
+          <li>Reports you submitted may be kept to enforce the rules and prevent abuse.</li>
+        </ul>
+        <p class="hs-not"><span class="tr">Google Play üzerinden yapılan ödemelerin kayıtları Google tarafından ayrıca tutulur.</span><span class="en">Records of payments made on Google Play are kept separately by Google.</span></p>
+      </div>
+      </div>
+    </div>
+    <div class="hs-oyun" data-oyun="yokus" hidden>
+      <div class="hs-kart">
+        <h2><span class="hs-ikon " aria-hidden="true">📱</span><span class="tr">Oyun İçinden Silme</span><span class="en">Delete in the Game</span></h2>
+        <ol class="adimlar blok-tr">
+          <li>Oyunu aç ve <b>Ayarlar › Hesap</b> bölümüne gir.</li>
+          <li><b>"Hesabımı sil"</b> seçeneğine dokun ve onayla.</li>
+        </ol>
+        <ol class="adimlar blok-en">
+          <li>Open the game and go to <b>Ayarlar (Settings) › Hesap (Account)</b>.</li>
+          <li>Tap <b>"Hesabımı sil"</b> (Delete my account) and confirm.</li>
+        </ol>
+        <p class="hs-not"><span class="tr">Bu oyun için kendi sunucumuz yoktur; bizde senin hakkında saklanan bilgi bulunmaz. Oyuna erişemiyorsan aşağıdaki formla yaz, verilerini nasıl sileceğini adım adım anlatalım.</span><span class="en">We do not run our own server for this game, so we hold no data about you. If you can't open the game, write to us with the form below and we'll walk you through deleting your data.</span></p>
+      </div>
+      <div class="hs-iki">
+      <div class="hs-kart">
+        <h2><span class="hs-ikon kirmizi" aria-hidden="true">🗑️</span><span class="tr">Silinen Veriler</span><span class="en">Data Deleted</span></h2>
+        <ul class="hs-liste blok-tr">
+          <li>Google hesabındaki bulut kaydın (oyun ilerlemesi)</li>
+          <li>Telefondaki oyun kaydın</li>
+          <li>Bu cihazdaki ayarların ve satın alma kayıtların</li>
+        </ul>
+        <ul class="hs-liste blok-en">
+          <li>The cloud save in your Google account (game progress)</li>
+          <li>The game save on your phone</li>
+          <li>Your settings and purchase records on this device</li>
+        </ul>
+      </div>
+      <div class="hs-kart">
+        <h2><span class="hs-ikon yesil" aria-hidden="true">🔒</span><span class="tr">Silinmeyen Veriler</span><span class="en">Data Kept</span></h2>
+        <ul class="hs-liste blok-tr">
+          <li>Google hesabın.</li>
+          <li>Google Play'den yaptığın satın alımlar.</li>
+          <li>Dünya sıralamasındaki skorun: Google Play Games uygulamasının ayarlarından silebilirsin.</li>
+        </ul>
+        <ul class="hs-liste blok-en">
+          <li>Your Google account.</li>
+          <li>Purchases made on Google Play.</li>
+          <li>Your world leaderboard score: you can remove it in the Google Play Games app settings.</li>
+        </ul>
+        <p class="hs-not"><span class="tr">Google Play üzerinden yapılan ödemelerin kayıtları Google tarafından ayrıca tutulur.</span><span class="en">Records of payments made on Google Play are kept separately by Google.</span></p>
+      </div>
+      </div>
+    </div>
+      <div class="hs-kart" id="form">
+        <h2><span class="hs-ikon sari" aria-hidden="true">✉️</span><span class="tr">Silme İsteği Gönder</span><span class="en">Send a Deletion Request</span></h2>
+        <p><span class="tr">Formu doldurup düğmeye bastığında e-posta uygulamanda hazır bir mesaj açılır; göndermen yeterli. Talebini en geç 30 gün içinde sonuçlandırır, sana e-postayla bilgi veririz. Şifreni ya da kart bilgilerini asla yazma.</span><span class="en">Fill in the form and tap the button: a ready-made message opens in your email app, just send it. We complete requests within 30 days and let you know by email. Never write your password or card details.</span></p>
+        <form id="silForm" novalidate>
+          <div class="form-izgara">
+            <div class="alan">
+              <label for="fOyun"><span class="tr">Oyun</span><span class="en">Game</span></label>
+              <select id="fOyun">
+                <option value="Gündüz Kuşağı Simülasyonu">Gündüz Kuşağı Simülasyonu</option>
+                <option value="Yokuş Simülasyonu">Yokuş Simülasyonu</option>
+              </select>
+            </div>
+            <div class="alan">
+              <label for="fAd"><span class="tr">Play Games oyuncu adı</span><span class="en">Play Games player name</span></label>
+              <input id="fAd" type="text" maxlength="60" autocomplete="off" placeholder="Oyuncu adı · Player name">
+            </div>
+            <div class="alan genis">
+              <label for="fNot"><span class="tr">Not</span><span class="en">Note</span><small><span class="tr">İsteğe bağlı</span><span class="en">Optional</span></small></label>
+              <textarea id="fNot" maxlength="600"></textarea>
+            </div>
+          </div>
+          <label class="onay"><input id="fOnay" type="checkbox"><span><span class="tr">Hesabımın ve yukarıda listelenen verilerin kalıcı olarak silineceğini, bu işlemin geri alınamayacağını anlıyorum.</span><span class="en">I understand that my account and the data listed above will be permanently deleted and this cannot be undone.</span></span></label>
+          <button class="gonder" type="submit"><span aria-hidden="true">✉️</span><span class="tr">Silme İsteği Gönder</span><span class="en">Send Deletion Request</span> <span aria-hidden="true">→</span></button>
+          <p class="form-hata" id="fHata" role="status"></p>
+        </form>
+        <p class="hs-not"><span class="tr">E-posta uygulaman açılmazsa</span><span class="en">If your email app does not open, write to</span> <a href="mailto:burakkuloglu52@gmail.com?subject=Veri%20silme">burakkuloglu52@gmail.com</a><span class="tr"> adresine "Veri silme" konulu bir e-posta gönder.</span><span class="en"> with the subject "Data deletion".</span></p>
+      </div>
+    <p class="hs-not"><span class="tr">Tüm seçenekler ve hakların için:</span><span class="en">For all options and your rights, see</span> <a href="veri-silme.html"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a> · <a href="gizlilik-politikasi.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></p>
+  </div>
+</main>
+
+<footer class="alt alt-yeni">
+  <div class="kap alt-izgara">
+    <div class="alt-marka">
+      <a class="logo" href="./" aria-label="Burka Games"><img class="logo-isaret" src="logo.svg" width="32" height="32" alt=""><span>BURKA <b>GAMES</b></span></a>
+      <p><span class="tr">Türkiye'den küçük ve bağımsız bir mobil oyun stüdyosu.</span><span class="en">A small, independent mobile game studio from Türkiye.</span></p>
+    </div>
+    <div class="alt-sutun">
+      <h4><span class="tr">Oyunlar</span><span class="en">Games</span></h4>
+      <ul>
+        <li><a href="gunduz-kusagi/">Gündüz Kuşağı Simülasyonu</a></li>
+        <li><a href="yokus-simulasyonu/">Yokuş Simülasyonu</a></li>
+      </ul>
+    </div>
+    <div class="alt-sutun">
+      <h4><span class="tr">Yasal</span><span class="en">Legal</span></h4>
+      <ul>
+        <li><a href="gizlilik-politikasi.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></li>
+        <li><a href="kullanim-kosullari.html"><span class="tr">Kullanım Koşulları</span><span class="en">Terms of Use</span></a></li>
+        <li><a href="cerez-politikasi.html"><span class="tr">Çerez Politikası</span><span class="en">Cookie Policy</span></a></li>
+        <li><a href="veri-silme.html"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a></li>
+      </ul>
+    </div>
+    <div class="alt-sutun">
+      <h4><span class="tr">İletişim</span><span class="en">Contact</span></h4>
+      <ul>
+        <li><a href="mailto:burakkuloglu52@gmail.com">burakkuloglu52@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="kap alt-son">
+    <span>© 2026 Burka Games</span>
+    <a href="hesap-silme.html"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, b = document.getElementById('dil');
+  b.addEventListener('click', function () {
+    var en = !d.classList.contains('ingilizce');
+    d.classList.toggle('ingilizce', en);
+    d.lang = en ? 'en' : 'tr';
+    try { localStorage.setItem('dil', en ? 'en' : 'tr'); } catch (e) {}
+  });
+})();
+</script>
+<script>
+(function () {
+  var en = function () { return document.documentElement.classList.contains('ingilizce'); };
+  var btns = document.querySelectorAll('[data-sec]'), sel = document.getElementById('fOyun');
+  function sec(k) {
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.sec === k ? 'true' : 'false'); });
+    document.querySelectorAll('[data-oyun]').forEach(function (d) { d.hidden = d.dataset.oyun !== k; });
+    sel.selectedIndex = k === 'yokus' ? 1 : 0;
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { sec(b.dataset.sec); }); });
+  sel.addEventListener('change', function () { sec(sel.selectedIndex === 1 ? 'yokus' : 'gunduz'); });
+  if (/yokus/.test(location.hash)) sec('yokus');
+  document.getElementById('silForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var ad = document.getElementById('fAd').value.trim(), not = document.getElementById('fNot').value.trim(), h = document.getElementById('fHata');
+    h.classList.remove('form-ok');
+    if (!ad) { h.textContent = en() ? 'Please enter your Play Games player name.' : 'Lütfen Play Games oyuncu adını yaz.'; document.getElementById('fAd').focus(); return; }
+    if (!document.getElementById('fOnay').checked) { h.textContent = en() ? 'Please tick the confirmation box.' : 'Lütfen onay kutusunu işaretle.'; return; }
+    var govde = 'Oyun / Game: ' + sel.value + '\nPlay Games oyuncu adı / player name: ' + ad + '\n\nNot / Note: ' + (not || '-') +
+      '\n\nHesabımın ve verilerimin kalıcı olarak silinmesini istiyorum. / I request permanent deletion of my account and data.';
+    location.href = 'mailto:burakkuloglu52@gmail.com?subject=' + encodeURIComponent('Hesap silme talebi - ' + sel.value) + '&body=' + encodeURIComponent(govde);
+    h.classList.add('form-ok');
+    h.textContent = en() ? 'Your email app should open now. Send the message to complete your request.' : 'E-posta uygulaman açılıyor. Talebini tamamlamak için mesajı gönder.';
+  });
+})();
+</script>
+</body>
+</html>
