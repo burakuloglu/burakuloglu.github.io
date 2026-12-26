@@ -216,3 +216,8 @@ h1 em { font-style: normal; color: var(--sari); }
 
 .bolum-koyu .baslik { margin-bottom: 22px; }
 .iletisim .bolum-etiket { background: var(--murekkep); color: var(--beyaz); }
+
+/* mağaza linki olan rozet */
+a.rozet { text-decoration: none; transition: transform 0.12s, box-shadow 0.12s; }
+a.rozet:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--murekkep); }
+a.rozet:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--murekkep); }
