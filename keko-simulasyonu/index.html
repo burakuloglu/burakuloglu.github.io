@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === "http:" && /(^|\.)burkagames\.com$/.test(location.hostname)) location.replace("https:" + location.href.slice(5));</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keko Simülasyonu · Burka Games</title>
+<meta name="description" content="Tezgâhını kur, mahallenin en sevilen kekosu ol! Pazarda sat, 42 aracı topla, modifiye et, ev al, dans et, okey oyna. Yakında Google Play\'de.">
+<meta name="theme-color" content="#138a5e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Keko Simülasyonu">
+<meta property="og:description" content="Tezgâh senin, mahalle senin! Yakında Google Play'de.">
+<meta property="og:image" content="https://burkagames.com/img/keko/kapak.jpg">
+<meta property="og:url" content="https://burkagames.com/keko-simulasyonu/">
+<link rel="icon" href="../img/keko/ikon.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/keko/ikon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="oyun.css">
+<script>
+(function () {
+  var d = document.documentElement, l = null;
+  try { l = localStorage.getItem('dil'); } catch (e) {}
+  if (l === 'en') { d.lang = 'en'; d.classList.add('ingilizce'); }
+})();
+</script>
+</head>
+<body class="keko">
+
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="oyun-logo" href="../" title="Burka Games">
+      <img src="../img/keko/ikon.png" width="40" height="40" alt="">
+      <span><b>Keko Simülasyonu</b><small>Burka Games</small></span>
+    </a>
+    <button class="dil" type="button" id="dil" aria-label="Dil / Language">
+      <span class="dil-tr">TR</span><span class="dil-en">EN</span>
+    </button>
+    <a class="ust-dugme" href="#indir"><span class="tr">Yakında</span><span class="en">Coming soon</span></a>
+  </div>
+</header>
+
+<main>
+
+  <section class="kahraman">
+    <div class="kap kahraman-ic">
+      <div class="kahraman-yazi">
+        <p class="ust-yazi"><span class="tr">Mahallenin en sevilen kekosu</span><span class="en">The best-loved keko on the block</span></p>
+        <h1>
+          <span class="tr">Tezgâh senin.<br>Motor senin.<br><em>Mahalle senin.</em></span>
+          <span class="en">Your stall.<br>Your bike.<br><em>Your block.</em></span>
+        </h1>
+        <p class="aciklama"><span class="tr">Keko'nun cebinde birkaç kuruş, kafasında büyük hayaller var. Domates sat, motorunu al, evini kur, araya bir de kolbastı sıkıştır.</span><span class="en">Keko has a few coins in his pocket and big dreams in his head. Sell tomatoes, buy a bike, get a home and squeeze in a dance or two.</span></p>
+        <div class="sayac">
+          <span class="sayac-ad"><span class="canli-nokta"></span><span class="tr">KEKOLİK</span><span class="en">KEKO SCORE</span></span>
+          <span class="sayac-sayi" id="sayac">1.071</span>
+          <span class="sayac-alt"><span class="tr">▲ oturdukça artıyor</span><span class="en">▲ rises while he squats</span></span>
+        </div>
+        <div class="indir-satir">
+          <span class="rozet" aria-label="Yakında Google Play'de">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#34d399" d="M4 2.5v19l10-9.5z"/><path fill="#60a5fa" d="M4 2.5l13 7.4-3 2.6z"/><path fill="#f87171" d="M4 21.5l13-7.4-3-2.6z"/><path fill="#fbbf24" d="M17 9.9l3.2 1.8c.7.4.7 1.2 0 1.6L17 15.1 14 12.5z"/></svg>
+            <span><small><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></small><span class="tr">Google Play'de</span><span class="en">on Google Play</span></span>
+          </span>
+        </div>
+        <p class="not"><span class="tr">Android · Ücretsiz · Türkçe</span><span class="en">Android · Free · Turkish</span></p>
+      </div>
+      <div class="kahraman-gorsel">
+        <div class="cihaz"><img src="../img/keko/keko-oturusu.jpg" width="1280" height="720" alt="Keko ejderli takımıyla çiçekçinin önünde çömelmiş oturuyor"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum bolum-koyu" id="haller">
+    <div class="kap">
+      <p class="ust-yazi"><span class="tr">Oyunun içinden</span><span class="en">Straight from the game</span></p>
+      <h2 class="buyuk"><span class="tr">Keko'nun hâlleri</span><span class="en">The many moods of Keko</span></h2>
+      <p class="bolum-aciklama"><span class="tr">Hepsi oyundan alınmış kareler, hiçbirine dokunmadık. Keko zaten böyle.</span><span class="en">All captured in the game, nothing added. Keko is just like this.</span></p>
+      <div class="mini-izgara">
+        <figure class="mini"><img src="../img/keko/ucan-tekme.jpg" width="932" height="430" loading="lazy" alt="Havada yatan Keko, uçan tekme atıyor"><figcaption><b><span class="tr">Uçan tekme</span><span class="en">Flying kick</span></b><span class="tr">Havada yatmak serbest, konmak ayrı mesele.</span><span class="en">Lying down mid-air is easy. Landing is another story.</span></figcaption></figure>
+        <figure class="mini"><img src="../img/keko/kolbasti.jpg" width="932" height="430" loading="lazy" alt="Ejderli takımla kulübün önünde kolbastı"><figcaption><b><span class="tr">Kolbastı</span><span class="en">Kolbastı dance</span></b><span class="tr">Ejderli takım giyilir, kulübün önünde oynanır.</span><span class="en">Dragon tracksuit on, dancing outside the club.</span></figcaption></figure>
+        <figure class="mini"><img src="../img/keko/sakalli.jpg" width="932" height="430" loading="lazy" alt="Afro saçlı, dede sakallı Keko"><figcaption><b><span class="tr">Afro ve dede sakalı</span><span class="en">Afro and grandpa beard</span></b><span class="tr">Berbere "Sen bilirsin abi" dedi.</span><span class="en">He told the barber: "Up to you, bro."</span></figcaption></figure>
+        <figure class="mini"><img src="../img/keko/takla.jpg" width="932" height="430" loading="lazy" alt="Kekonya'nın önünde ters takla"><figcaption><b><span class="tr">Ters takla</span><span class="en">Backflip</span></b><span class="tr">Koltuk almaya gelmişti.</span><span class="en">He only came to buy a sofa.</span></figcaption></figure>
+        <figure class="mini"><img src="../img/keko/robot.jpg" width="932" height="430" loading="lazy" alt="Gece kulübünün önünde robot dansı"><figcaption><b><span class="tr">Robot dansı</span><span class="en">Robot dance</span></b><span class="tr">Kapıdaki görevli hiç etkilenmedi.</span><span class="en">The doorman was not impressed.</span></figcaption></figure>
+        <figure class="mini"><img src="../img/keko/ucan-yumruk.jpg" width="932" height="430" loading="lazy" alt="Keko süper kahraman gibi uçarak yumruk atıyor"><figcaption><b><span class="tr">Uçan yumruk</span><span class="en">Flying punch</span></b><span class="tr">Pelerin yok, özgüven var.</span><span class="en">No cape, all confidence.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="ozellik-sira">
+    <div class="kap satir">
+      <div class="cihaz"><img src="../img/keko/pazar.jpg" width="1280" height="720" loading="lazy" alt="Keko tezgâhın arkasında bağırıyor, Nazmiye Teyze elma istiyor"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Pazar tezgâhı</span><span class="en">Market stall</span></p>
+        <h2><span class="tr">Bağır, tart, sat!</span><span class="en">Shout, weigh, sell!</span></h2>
+        <p><span class="tr">Sabah halden malını al, tezgâhını diz, fiyatını sen koy. Müşteri pazarlık eder, sen tartıya bakarsın. Ne kadar çok bağırırsan o kadar çok gelirler.</span><span class="en">Buy your goods at dawn, set up your stall and name your own prices. Customers haggle while you watch the scales. The louder you shout, the more of them come.</span></p>
+        <ul class="cipler"><li><span class="tr">Hal pazarlığı</span><span class="en">Wholesale market</span></li><li><span class="tr">Tartı</span><span class="en">Weighing</span></li><li><span class="tr">Pazarlık</span><span class="en">Haggling</span></li></ul>
+      </div>
+    </div>
+
+    <div class="kap satir ters">
+      <div class="cihaz"><img src="../img/keko/on-kaldirma.jpg" width="1280" height="720" loading="lazy" alt="Keko motorla ön kaldırıyor"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">42 motor ve araba</span><span class="en">42 bikes and cars</span></p>
+        <h2><span class="tr">Altında motor, önünde yol</span><span class="en">Your bike, your street</span></h2>
+        <p><span class="tr">Vızvız'la başla, Karaduman'a kadar çık. Ön kaldır, yan yat, korna çal. Hepsi bizim uydurduğumuz modeller, hepsi mahallenin yollarında.</span><span class="en">Start on a tiny moped and work your way up to a beast. Pop wheelies, lean low, honk. Every model is our own invention.</span></p>
+        <ul class="cipler"><li><span class="tr">21 motor</span><span class="en">21 bikes</span></li><li><span class="tr">21 araba</span><span class="en">21 cars</span></li><li><span class="tr">Ön kaldırma</span><span class="en">Wheelies</span></li></ul>
+      </div>
+    </div>
+
+    <div class="kap satir">
+      <div class="cihaz"><img src="../img/keko/modifiye.jpg" width="1280" height="720" loading="lazy" alt="Modifiye garajında altın yıldız jant"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Modifiye garajı</span><span class="en">Tuning garage</span></p>
+        <h2><span class="tr">Sadık Usta'ya ver, tanıyamazsın</span><span class="en">Hand it to Sadık, get a new car back</span></h2>
+        <p><span class="tr">Jant, neon, egzoz, baba korna, arka yazı. Parçanı seç, araban gözünün önünde değişsin.</span><span class="en">Rims, neon, exhausts, daddy horns and rear-window slogans. Pick a part and watch your car change.</span></p>
+        <ul class="cipler"><li><span class="tr">Jant</span><span class="en">Rims</span></li><li><span class="tr">Neon</span><span class="en">Neon</span></li><li><span class="tr">Korna</span><span class="en">Horns</span></li><li><span class="tr">Arka yazı</span><span class="en">Slogans</span></li></ul>
+      </div>
+    </div>
+
+    <div class="kap satir ters">
+      <div class="cihaz"><img src="../img/keko/lunapark.jpg" width="1280" height="720" loading="lazy" alt="Dereboyu Lunapark akşam ışıkları"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Mahalle hayatı</span><span class="en">Street life</span></p>
+        <h2><span class="tr">İş bitince lunapark</span><span class="en">Work done? Funfair time</span></h2>
+        <p><span class="tr">Dönme dolap, çarpışan oto, balon atışı. Canın isterse kahveye gir, okey ya da tavla at. Akşam da Domates Club'da dans et.</span><span class="en">Ferris wheel, bumper cars, balloon darts. Or drop by the café for okey and backgammon, then dance at Domates Club.</span></p>
+        <ul class="cipler"><li><span class="tr">Lunapark</span><span class="en">Funfair</span></li><li><span class="tr">101 Okey</span><span class="en">Okey</span></li><li><span class="tr">Tavla</span><span class="en">Backgammon</span></li></ul>
+      </div>
+    </div>
+
+    <div class="kap satir">
+      <div class="cihaz"><img src="../img/keko/ev.jpg" width="1280" height="720" loading="lazy" alt="Keko'nun yeni evinin girişi"></div>
+      <div class="satir-yazi">
+        <p class="ust-yazi"><span class="tr">Ev ve dükkân</span><span class="en">Homes and shops</span></p>
+        <h2><span class="tr">Gecekondudan rezidansa</span><span class="en">From shack to penthouse</span></h2>
+        <p><span class="tr">Kazandıkça evini büyüt, Kekonya'dan eşya seç, istediğin yere koy. Yetmedi mi? Mahalledeki dükkânları da al, kira topla.</span><span class="en">Upgrade your home as you earn, pick furniture at Kekonya and place it where you like. Still hungry? Buy shops around the neighbourhood and collect rent.</span></p>
+        <ul class="cipler"><li><span class="tr">9 ev</span><span class="en">9 homes</span></li><li><span class="tr">Mobilya</span><span class="en">Furniture</span></li><li><span class="tr">Kira geliri</span><span class="en">Rental income</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum">
+    <div class="kap">
+      <p class="ust-yazi"><span class="tr">Neler var?</span><span class="en">What's inside?</span></p>
+      <h2 class="buyuk"><span class="tr">Mahallede yapacak iş çok</span><span class="en">Plenty to do on the block</span></h2>
+      <div class="ozellik-izgara">
+        <div><span class="oi">🍅</span><b><span class="tr">Pazar tezgâhı</span><span class="en">Market stall</span></b><p><span class="tr">Halden al, diz, tart, sat.</span><span class="en">Buy, stack, weigh, sell.</span></p></div>
+        <div><span class="oi">🧍</span><b><span class="tr">Keko oturuşu</span><span class="en">The keko squat</span></b><p><span class="tr">Topuklar yerde, kollar dizde.</span><span class="en">Heels down, arms on knees.</span></p></div>
+        <div><span class="oi">🏍️</span><b><span class="tr">42 araç</span><span class="en">42 vehicles</span></b><p><span class="tr">21 motor, 21 araba; hepsi hayalî.</span><span class="en">21 bikes and 21 cars, all fictional.</span></p></div>
+        <div><span class="oi">🔧</span><b><span class="tr">Modifiye</span><span class="en">Tuning</span></b><p><span class="tr">Jant, neon, egzoz, korna.</span><span class="en">Rims, neon, exhaust, horns.</span></p></div>
+        <div><span class="oi">🏠</span><b><span class="tr">9 ev</span><span class="en">9 homes</span></b><p><span class="tr">Gecekondudan rezidansa.</span><span class="en">From shack to penthouse.</span></p></div>
+        <div><span class="oi">💼</span><b><span class="tr">8 meslek</span><span class="en">8 careers</span></b><p><span class="tr">Pazarcıdan dolmuşçuya.</span><span class="en">From stallholder to minibus driver.</span></p></div>
+        <div><span class="oi">🀄</span><b><span class="tr">Okey ve tavla</span><span class="en">Okey and backgammon</span></b><p><span class="tr">Kahvede çayına oynanır.</span><span class="en">Played over tea at the café.</span></p></div>
+        <div><span class="oi">👕</span><b><span class="tr">Keko tarzı</span><span class="en">Keko style</span></b><p><span class="tr">Saç, sakal, eşofman, zincir.</span><span class="en">Hair, beard, tracksuits, chains.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kapanis" id="indir">
+    <div class="kap kapanis-ic">
+      <div>
+        <h2><span class="tr">Keko çömeldi, <em>seni bekliyor!</em></span><span class="en">Keko is squatting, <em>waiting for you!</em></span></h2>
+        <p><span class="tr">Oyun ücretsiz; yalnızca izlemek istersen çıkan reklamlar ve isteğe bağlı uygulama içi satın almalar var. Google Play'e çıkınca indirme bağlantısı burada olacak.</span><span class="en">The game is free, with ads you only see if you choose to watch them and optional in-app purchases. The download link will appear here once it's on Google Play.</span></p>
+        <p style="margin-top:14px"><a href="../keko-gizlilik" style="color:#fff;font-weight:800"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></p>
+      </div>
+      <span class="rozet rozet-buyuk" aria-label="Yakında Google Play'de">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#34d399" d="M4 2.5v19l10-9.5z"/><path fill="#60a5fa" d="M4 2.5l13 7.4-3 2.6z"/><path fill="#f87171" d="M4 21.5l13-7.4-3-2.6z"/><path fill="#fbbf24" d="M17 9.9l3.2 1.8c.7.4.7 1.2 0 1.6L17 15.1 14 12.5z"/></svg>
+        <span><small><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></small><span class="tr">Google Play'de</span><span class="en">on Google Play</span></span>
+      </span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="alt alt-yeni">
+  <div class="kap alt-izgara">
+    <div class="alt-marka">
+      <a class="logo" href="../" aria-label="Burka Games"><img class="logo-isaret" src="../logo.svg" width="32" height="32" alt=""><span>BURKA <b>GAMES</b></span></a>
+      <p><span class="tr">Türkiye'den küçük ve bağımsız bir mobil oyun stüdyosu.</span><span class="en">A small, independent mobile game studio from Türkiye.</span></p>
+    </div>
+    <div class="alt-sutun">
+      <h4><span class="tr">Oyunlar</span><span class="en">Games</span></h4>
+      <ul>
+        <li><a href="../gunduz-kusagi/">Gündüz Kuşağı Simülasyonu</a></li>
+        <li><a href="../yokus-simulasyonu/">Yokuş Simülasyonu</a></li>
+        <li><a href="../keko-simulasyonu/">Keko Simülasyonu</a></li>
+      </ul>
+    </div>
+    <div class="alt-sutun">
+      <h4><span class="tr">Yasal</span><span class="en">Legal</span></h4>
+      <ul>
+        <li><a href="../gizlilik-politikasi"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a></li>
+        <li><a href="../kullanim-kosullari"><span class="tr">Kullanım Koşulları</span><span class="en">Terms of Use</span></a></li>
+        <li><a href="../cerez-politikasi"><span class="tr">Çerez Politikası</span><span class="en">Cookie Policy</span></a></li>
+        <li><a href="../veri-silme"><span class="tr">Veri Silme Talebi</span><span class="en">Data Deletion Request</span></a></li>
+      </ul>
+    </div>
+    <div class="alt-sutun">
+      <h4><span class="tr">İletişim</span><span class="en">Contact</span></h4>
+      <ul>
+        <li><a href="mailto:burkagamescontact@gmail.com">burkagamescontact@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="kap alt-son">
+    <span>© 2026 Burka Games</span>
+    <a href="../hesap-silme"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, b = document.getElementById('dil');
+  b.addEventListener('click', function () {
+    var en = !d.classList.contains('ingilizce');
+    d.classList.toggle('ingilizce', en);
+    d.lang = en ? 'en' : 'tr';
+    try { localStorage.setItem('dil', en ? 'en' : 'tr'); } catch (e) {}
+  });
+  var s = document.getElementById('sayac'), n = 1071;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  setInterval(function () {
+    n += 1;
+    s.textContent = n.toLocaleString('tr-TR');
+  }, 900);
+})();
+</script>
+</body>
+</html>
